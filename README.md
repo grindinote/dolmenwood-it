@@ -206,6 +206,57 @@ Nessun dato del tuo mondo viene toccato.
 
 ---
 
+## Segnalazioni, refusi e collaborazione
+
+**Ogni refuso è benvenuto**: la traduzione è in versione BETA e si corregge grazie a chi la usa.
+Segnalare un errore o proporre una correzione è utile e non richiede competenze tecniche, né
+tool particolari. Basta un account GitHub gratuito (se non ce l'hai: su github.com premi
+**Sign up** e crea un account). Puoi scrivere in italiano o in inglese.
+
+### Segnalare un errore o un refuso (senza toccare i file)
+
+1. Apri la pagina del repository: <https://github.com/grindinote/dolmenwood-it>
+2. Clicca la scheda **Issues** in alto, poi il pulsante verde **New issue**.
+3. Nel **titolo** scrivi in breve cosa hai trovato (es. «Refuso nel compendio Classi: Bardo»).
+4. Nel **testo** indica, con la maggior precisione possibile:
+   - dove l'hai visto (quale compendio, scheda o messaggio);
+   - il testo sbagliato, se puoi copiato e incollato;
+   - il testo corretto che ci dovrebbe essere;
+   - una schermata, se ti va (trascinala nel riquadro del testo dell'issue).
+5. Clicca **Submit new issue**. Fine: la segnalazione è visibile a tutti e il curatore la
+   corregge.
+
+### Proporre direttamente la correzione (pull request, anche dal browser)
+
+Se preferisci correggere tu il testo, puoi farlo direttamente dal sito di GitHub, senza
+installare nulla:
+
+1. Trova il file da modificare usando questa tabella:
+
+   | Cosa vuoi correggere | File |
+   |---|---|
+   | interfaccia, messaggi, schede | `lang/it.json` |
+   | tratti | `lang/it-traits.json` |
+   | classi (file di interfaccia) | `lang/it-classes.json` |
+   | stirpi (file di interfaccia) | `lang/it-kindreds.json` |
+   | compendio classi | `translations/it/dolmenwood.classes.json` |
+   | compendio stirpi | `translations/it/dolmenwood.kindreds.json` |
+   | compendio mappe e Avvio Rapido | `translations/it/dolmenwood.maps.json` |
+
+2. Apri il file su GitHub e clicca l'icona della **matita** (*Edit this file*).
+3. Modifica **solo il testo da correggere**, lasciando intatti punteggiatura delle chiavi,
+   virgolette, virgole, graffe e numeri/dadi. I file sono JSON: se rompi la struttura
+   (una virgola di troppo, una virgola mancante, un doppio apice non chiuso) il modulo
+   non carica. Se non sei sicuro, ripiega sull'issue del punto precedente.
+4. Clicca **Propose changes** (pulsante verde). GitHub chiede di creare una copia del
+   repository (**fork**): accetta pure, è automatico e gratuito.
+5. Compila il riquadro **Description** (che cosa hai corretto e perché), poi clicca
+   **Create pull request**.
+6. La proposta viene esaminata e, se va bene, unita alla traduzione.
+
+In generale: **le segnalazioni sono sempre benvenute**, sia un refuso di una lettera sia una
+frase da rifare. Anche un dubbio su un termine di gioco è una segnalazione utile.
+
 ## Crediti
 
 Dolmenwood © Necrotic Gnome (<https://necroticgnome.com/>).

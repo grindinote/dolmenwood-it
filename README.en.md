@@ -204,6 +204,56 @@ world is touched.
 
 ---
 
+## Typos, reports and contributing
+
+**Every typo is welcome**: the translation is in BETA and improves thanks to its users.
+Reporting an error or suggesting a correction is useful and requires no technical skills or
+special tools. You only need a free GitHub account (if you do not have one: on github.com
+press **Sign up** and create one). You may write in English or in Italian.
+
+### Reporting an error or typo (without touching files)
+
+1. Open the repository page: <https://github.com/grindinote/dolmenwood-it>
+2. Click the **Issues** tab at the top, then the green **New issue** button.
+3. In the **title**, write briefly what you found (e.g. «Typo in Classes compendium: Bard»).
+4. In the **body**, state as precisely as you can:
+   - where you saw it (which compendium, sheet or message);
+   - the wrong text, copied and pasted if possible;
+   - the correct text it should be;
+   - a screenshot, if you like (drag it into the issue text box).
+5. Click **Submit new issue**. Done: the report is public and the maintainer fixes it.
+
+### Proposing a fix directly (pull request, from the browser too)
+
+If you prefer to fix the text yourself, you can do it right on the GitHub website, without
+installing anything:
+
+1. Find the file to change using this table:
+
+   | What you want to fix | File |
+   |---|---|
+   | interface, messages, sheets | `lang/it.json` |
+   | traits | `lang/it-traits.json` |
+   | classes (interface file) | `lang/it-classes.json` |
+   | kindreds (interface file) | `lang/it-kindreds.json` |
+   | classes compendium | `translations/it/dolmenwood.classes.json` |
+   | kindreds compendium | `translations/it/dolmenwood.kindreds.json` |
+   | maps compendium and Quickstart | `translations/it/dolmenwood.maps.json` |
+
+2. Open the file on GitHub and click the **pencil** icon (*Edit this file*).
+3. Change **only the text to be fixed**, leaving keys, quotes, commas, braces and
+   numbers/dice untouched. The files are JSON: if you break the structure (an extra comma,
+   a missing comma, an unclosed quote) the module will not load. If unsure, use the issue
+   route above instead.
+4. Click **Propose changes** (green button). GitHub asks you to create a copy of the
+   repository (**fork**): accept, it is automatic and free.
+5. Fill in the **Description** box (what you fixed and why), then click **Create pull
+   request**.
+6. Your proposal is reviewed and, if accepted, merged into the translation.
+
+In short: **reports are always welcome**, whether it is a one-letter typo or a sentence
+that needs rephrasing. A question about a game term is a useful report too.
+
 ## Credits
 
 Dolmenwood © Necrotic Gnome (<https://necroticgnome.com/>).
