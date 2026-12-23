@@ -254,6 +254,40 @@ installing anything:
 In short: **reports are always welcome**, whether it is a one-letter typo or a sentence
 that needs rephrasing. A question about a game term is a useful report too.
 
+### Can't do it on your own? Ask an AI assistant
+
+If installing or fixing seems complicated, you can ask an AI assistant (for example
+ChatGPT, Claude or Gemini) to guide you: it is allowed and needs no prior experience.
+Copy and paste one of the texts below, filling in what is in brackets.
+
+**For installation** (state your system: Windows, macOS or Linux):
+
+> I am installing the Foundry VTT module «dolmenwood-it» on my computer (Windows/macOS/Linux).
+> Read the instructions in this README (paste them below) and guide me step by step:
+> tell me where to find the Data folder, which folders to create and what to copy where,
+> and ask me if any step is unclear. Do not give me commands that require me to reply.
+
+**For fixing a typo**:
+
+> This is the JSON file from the repository github.com/grindinote/dolmenwood-it (paste the
+> file content or the relevant portion here). In the text «(wrong text)» there is an error:
+> it should read «(correct text)». Tell me exactly how to edit the file keeping the JSON
+> valid, and check that commas and quotes are right.
+
+**For drafting a report**:
+
+> Help me write a GitHub issue in English: I found this error in the dolmenwood-it module
+> for Foundry VTT: (describe where, the wrong text and the correct one). Give me a ready-to-
+> paste title and body.
+
+Two warnings:
+
+- **never paste personal data** (passwords, emails, keys, card numbers): they are not needed
+  for this;
+- an AI can make mistakes: **always check** its answers against the instructions in this
+  README, and if it tells you to delete or change files not mentioned here, stop and do
+  not do it.
+
 ## Credits
 
 Dolmenwood © Necrotic Gnome (<https://necroticgnome.com/>).

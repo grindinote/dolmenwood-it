@@ -257,6 +257,40 @@ installare nulla:
 In generale: **le segnalazioni sono sempre benvenute**, sia un refuso di una lettera sia una
 frase da rifare. Anche un dubbio su un termine di gioco è una segnalazione utile.
 
+### Non te la cavi da solo? Fatti aiutare da un'AI
+
+Se l'installazione o la correzione ti sembrano complicate, puoi farti guidare da un
+assistente AI (per esempio ChatGPT, Claude o Gemini): è permesso e non serve esperienza.
+Copia e incolla uno dei testi qui sotto, sostituendo quello che è tra parentesi.
+
+**Per l'installazione** (descrivi il tuo sistema: Windows, macOS o Linux):
+
+> Sto installando il modulo Foundry VTT «dolmenwood-it» sul mio computer (Windows/macOS/Linux).
+> Leggi le istruzioni di questo README (incollale qui sotto) e guidami passo per passo:
+> dimmi dove trovare la cartella Data, quali cartelle creare e cosa copiare dove, e
+> chiedimi se un passaggio non è chiaro. Non darmi comandi a cui non posso rispondere.
+
+**Per correggere un refuso**:
+
+> Questo è il file JSON del repository github.com/grindinote/dolmenwood-it (incolla qui il
+> contenuto o la porzione di file). Nel testo «(testo sbagliato)» c'è un errore: dovrebbe
+> essere «(testo corretto)». Dimmi esattamente come modificare il file mantenendo il JSON
+> valido, e controlla che la virgola e le virgolette siano giuste.
+
+**Per capire cosa scrivere in una segnalazione**:
+
+> Aiutami a scrivere una segnalazione (issue) per GitHub in italiano: ho trovato questo
+> errore nel modulo dolmenwood-it per Foundry VTT: (descrivi dove, il testo sbagliato e
+> quello corretto). Scrivimi titolo e testo pronti da incollare.
+
+Due avvertenze:
+
+- **non incollare dati personali** (password, email, chiavi, numeri di carte): per questo
+  lavoro non servono;
+- l'AI può sbagliare: **controlla sempre** quello che ti risponde sulle istruzioni di
+  questo README, e se ti dice di eliminare o cambiare file che qui non sono nominati,
+  fermati e non farlo.
+
 ## Crediti
 
 Dolmenwood © Necrotic Gnome (<https://necroticgnome.com/>).
