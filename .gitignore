@@ -1,0 +1,5 @@
+.DS_Store
+._*
+*.bkp-*
+*.bak
+__pycache__/

@@ -1,0 +1,61 @@
+{
+ "label": "Classi",
+ "entries": {
+  "2dcd501fb8882393": {
+   "_id": "2dcd501fb8882393",
+   "name": "Breggolo"
+  },
+  "32702c391f4ee479": {
+   "_id": "32702c391f4ee479",
+   "name": "Guerriero"
+  },
+  "5eaf6939b103923f": {
+   "_id": "5eaf6939b103923f",
+   "name": "Frate"
+  },
+  "70fcf51c07c20b1b": {
+   "_id": "70fcf51c07c20b1b",
+   "name": "Bardo"
+  },
+  "7eb06dd728ac0aae": {
+   "_id": "7eb06dd728ac0aae",
+   "name": "Spaventaboschi"
+  },
+  "8353cdaa0cf57b45": {
+   "_id": "8353cdaa0cf57b45",
+   "name": "Mago"
+  },
+  "84aa72d1494651c1": {
+   "_id": "84aa72d1494651c1",
+   "name": "Ladro"
+  },
+  "901062d2126b4729": {
+   "_id": "901062d2126b4729",
+   "name": "Cavaliere"
+  },
+  "9cdb6fe7dcb70010": {
+   "_id": "9cdb6fe7dcb70010",
+   "name": "Cacciatore"
+  },
+  "9da58069c7b2c325": {
+   "_id": "9da58069c7b2c325",
+   "name": "Incantatore"
+  },
+  "ac2d0e3910d241b4": {
+   "_id": "ac2d0e3910d241b4",
+   "name": "Chierico"
+  },
+  "b580953ec296944c": {
+   "_id": "b580953ec296944c",
+   "name": "Grimalchino"
+  },
+  "ce8d7dd968db07b9": {
+   "_id": "ce8d7dd968db07b9",
+   "name": "Elfo"
+  },
+  "e6f0fac4bfb5d2be": {
+   "_id": "e6f0fac4bfb5d2be",
+   "name": "Muschiolino"
+  }
+ }
+}

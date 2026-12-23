@@ -1,0 +1,934 @@
+{
+ "label": "Mappe",
+ "entries": {
+  "Q7sQpoF461ofXxYo": {
+   "_id": "Q7sQpoF461ofXxYo",
+   "description": "<p><em>La mappa esagonale di Dolmenwood: esagoni di sei miglia, insediamenti, strade e fiumi.</em></p><p>Un'anteprima statica della <strong>Mappa Esagonale del Giocatore (Interattiva)</strong> del modulo premium Dolmenwood, che fornisce tutto il contenuto di Dolmenwood collegato a ogni esagono.</p>",
+   "name": "Mappa Esagonale del Giocatore (Anteprima)",
+   "folders": {
+    "Dolmenwood Maps": "Mappe di Dolmenwood",
+    "Player Maps": "Mappe del Giocatore"
+   },
+   "scenes": {
+    "DUcbqgVJVSwEimzT": {
+     "_id": "DUcbqgVJVSwEimzT",
+     "name": "Mappa Esagonale del Giocatore (Anteprima)",
+     "navName": "Dolmenwood"
+    }
+   }
+  },
+  "cAE7pKCKmhgYmSs6": {
+   "_id": "cAE7pKCKmhgYmSs6",
+   "description": "<p><em>Una resa artistica e colorata di Dolmenwood, che raffigura il Bosco come descritto dalla gente del luogo, comprese le presunte ubicazioni di alcuni siti menzionati nelle leggende e nel folclore.</em></p><p>La mappa di Dolmenwood dei giocatori senza esagoni, senza griglia, per mostrare la conformazione del territorio. Per rivelare la mappa esagono per esagono, usa la <strong>Mappa Esagonale del Giocatore (Interattiva)</strong> del modulo premium Dolmenwood.</p>",
+   "name": "Mappa Semplice del Giocatore di Dolmenwood",
+   "folders": {
+    "Dolmenwood Maps": "Mappe di Dolmenwood",
+    "Player Maps": "Mappe del Giocatore"
+   },
+   "scenes": {
+    "pzDOtFtNwEqz8gUU": {
+     "_id": "pzDOtFtNwEqz8gUU",
+     "name": "Mappa Semplice del Giocatore di Dolmenwood",
+     "navName": "Dolmenwood"
+    }
+   }
+  },
+  "fpl6pHMjN6NiMDwE": {
+   "_id": "fpl6pHMjN6NiMDwE",
+   "caption": "Il Tessitore &amp; i Berretti Rossi",
+   "description": "<p><em>Invitati a prendere il tè da una sarta che si dice intrecci magicamente nei capi che crea, i giocatori si avventurano sotto le fronde del Dolmenbosco. Arrivati alla sua casetta, la trovano issata in alto tra i rami di una quercia, con suoni di vetri rotti e urla provenienti dall'interno. Riusciranno i giocatori a sconfiggere i capricciosi rapitori della tessitrice e a sedersi finalmente per quella tazza di tè promessa?</em></p><p>Questo Avvio Rapido introduce i giocatori al <strong>GDR Dolmenwood</strong>—uno strano gioco di avventura da fiaba, che evoca meraviglia, orrore, bizzarria e stranezza del folclore britannico. Include 6 personaggi pronti da giocare, regole introduttive e una breve avventura, <em>Il Tessitore &amp; i Berretti Rossi</em>.</p><p><em>Progettato per 3–6 giocatori e un Arbitro.</em></p>",
+   "name": "Dolmenwood Avvio Rapido",
+   "folders": {
+    "Dolmenwood Quick-Start": "Dolmenwood Avvio Rapido",
+    "Pre-Generated Characters": "Personaggi Pre-Generati",
+    "The Weaver & the Redcaps": "Il Tessitore & i Berretti Rossi",
+    "Spells": "Incantesimi",
+    "Magic Items": "Oggetti Magici"
+   },
+   "journals": {
+    "Zsu4G7vJJBdnuJIs": {
+     "_id": "Zsu4G7vJJBdnuJIs",
+     "name": "Regole Base di Dolmenwood",
+     "pages": {
+      "Welcome to Dolmenwood": {
+       "name": "Benvenuto a Dolmenwood",
+       "text": "<p class=\"subtitle\">I primi passi di un viandante nella foresta ammaliante e piena d'insidie.</p><p>Questo Avvio Rapido è una porta verso l'avventura nel pericoloso regno di Dolmenwood: una distesa di boschi intricati, radure ricoperte di funghi e paludi fetide ai selvaggi confini della civiltà. Pieno di intrighi, segreti e magia, Dolmenwood attrae viaggiatori dallo spirito avventuroso, sfidandoli a inoltrarsi.</p><h2>Materiali Necessari</h2><p>Per vivere la tua prima incursione nel Dolmenwood, ti serviranno:</p><ul><li><strong>1 Arbitro:</strong> Il master che leggerà questo libro e condurrà l'avventura.</li><li><strong>3–6 giocatori:</strong> Partecipanti che assumeranno ciascuno il ruolo di un avventuriero nel Dolmenwood.</li><li><strong>Dadi poliedrici:</strong> Dolmenwood usa i dadi standard dei GDR, principalmente [[/r d4]], [[/r d6]], [[/r d8]]e [[/r d20]].</li><li><strong>Blocco note:</strong> Matite e carta bianca per prendere appunti e disegnare mappe.</li></ul><h2>In Questo Avvio Rapido</h2><p><strong>Regole base:</strong> @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.wKXecJ2zBpYbp0YM]{Regole Base}.</p><p><strong>Personaggi pre-generati:</strong> @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.G4cK3x6Ra07C05pg]{Personaggi Pre-Generati}.</p><p><strong>Capacità dei personaggi:</strong> @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.eDNtMfg3bNhBPFll]{Magia}. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.8FVlwfkh4TTlTdyd]{Abilità}.</p><p><strong>Regole di avventura:</strong> @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Esplorazione}. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.exB7FvXNYZH0tEhr]{Incontri}. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.U0lHH7E917TC6imv]{Combattimento}.</p><p><strong>Avventura Il Tessitore &amp; i Berretti Rossi:</strong> @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.keKzdM7mTyOJ3uW5]{Il Tessitore &amp; i Berretti Rossi}.</p><h2>Iniziare a Giocare</h2><p><strong>L'Arbitro</strong> dovrebbe leggere tutto l'Avvio Rapido prima del gioco, per comprendere l'avventura e le regole base del gioco. <strong>I giocatori</strong> dovrebbero dare un'occhiata ai personaggi disponibili (@UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.G4cK3x6Ra07C05pg]{Personaggi Pre-Generati}) e sceglierne uno ciascuno, consultando la guida alle regole base a @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.wKXecJ2zBpYbp0YM]{Regole Base} seconda delle necessità.</p><p><strong>Incantatori:</strong> Chi gioca Merrild Bockstump o Guillem Dunwaller dovrebbe scegliere un incantesimo: vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.eDNtMfg3bNhBPFll]{Magia}.</p><h2>Avanzamento del Personaggio</h2><p>I giocatori puntano ad avanzare nel gioco guadagnando Punti Esperienza (PX), assegnati dall'Arbitro (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Esplorazione}). I PX sono assegnati principalmente per il tesoro acquisito nelle avventure, più una piccola quantità per aver sconfitto i nemici.</p><p><strong>Salire di Livello:</strong> Il <em>Tomo del Giocatore di Dolmenwood</em> contiene le regole complete per far avanzare i personaggi fino al Livello 15.</p><h2>Ambientazione di Dolmenwood</h2><h3>Popoli Senzienti</h3><p>Sebbene gli umani dominino le zone abitate del Dolmenwood, non sono l'unico popolo a chiamarlo casa.</p><p><strong>Breggoli:</strong> La regione dell'Altopiano di Dolmenwood sud-occidentale è governata fin dall'antichità dai breggoli dalla testa di capra. I breggoli si dividono in due caste, distinte dalla lunghezza delle corna: i nobili cornalunghe e i popolani cornacorte.</p><p><strong>Muschiolini:</strong> Le umide bassure infestate dai funghi del Pacciameto, nei boschi orientali, ospitano un popolo timido e minuto chiamato muschiolini, in parte di carne mortale e in parte pianta o fungo.</p><p><strong>Fate e semi-fate:</strong> Tra la miriade di popoli della Terra delle Fate, alcuni si avventurano nel Dolmenwood e si mescolano ai popoli mortali: elfi, ultraterreni e bellissimi, il piccolo popolo felino noto come grimalchini e gli spaventaboschi dal volto di pipistrello sono i più comunemente incontrati.</p><p><strong>Altri esseri senzienti:</strong> Fuori dai sentieri battuti, innumerevoli creature attendono di essere scoperte. Goblin imbroglioni vendono frutti fatati e merci discutibili; gli scrabbei emergono dalla loro rete di tunnel, impazienti di esplorare; persino un uccello o un animale può sorprendere i viandanti salutandoli dal ciglio della strada, ponendo un indovinello o maledicendo la loro intrusione.</p><h3>Fazioni e Poteri</h3><p><strong>Il Ducato di Collefelce:</strong> Governando dal Castel Collefelce, considerato inespugnabile, i duchi fanno risalire la loro stirpe ai primi coloni della regione. Tutti i popoli mortali del Bosco, dal mendicante più umile al signore più alto, giurano fedeltà al duca.</p><p><strong>La Chiesa Pluritina:</strong> Sebbene abbia molto peso politico, la monoteista Chiesa Pluritina è ultimamente decaduta nel Dolmenwood. Molti santuari e cappelle dedicati ai cento santi della Chiesa sono caduti in rovina e sono stati riconquistati dalla foresta.</p><p><strong>Nobili fatati:</strong> Dove ora regnano i mortali, un tempo tenevano corte i grandi nobili fatati. L'intero Dolmenwood era un tempo il dominio di un crudele signore elfico noto come il Principe Gelido, signore dell'inverno eterno. Racconti spaventosi del suo ritorno nel Dolmenwood e della sua furia glaciale formano un filo comune nel folclore di chi abita nel suo antico dominio.</p><p><strong>Il Signore dei Nag:</strong> Una figura malvagia e imbrogliatrice del folclore locale, che si dice tenga una corte empia nei contorti boschi settentrionali, dove si annidano i suoi eserciti di breggoli corrotti e altre creature del Caos. Il Signore dei Nag è noto nelle fiabe come il \"Re del Bosco\", ed è raffigurato come in parte uomo, in parte unicorno, con nove zampe.</p>"
+      },
+      "Basic Rules": {
+       "name": "Regole Base",
+       "text": "<p class=\"subtitle\">Le regole di gioco più comuni, comprese le statistiche di gioco degli avventurieri.</p><h2>Tiri di Dado</h2><p><strong>Notazione:</strong> Dolmenwood usa la notazione standard per i tiri di dado: «[[/r 2d6+4]]» significa tira e somma 2 dadi a sei facce, poi aggiungi 4.</p><p><strong>Tiri a bersaglio:</strong> La maggior parte delle regole richiede un tiro di dado contro un numero bersaglio specificato. Uguale o superiore significa successo.</p><p><strong>Tiri di probabilità:</strong> Alcune regole specificano una probabilità usando la notazione X-su-Y (ad es. 2-su-6). Tira il tipo di dado appropriato (ad es. [[/r d6]] per una probabilità X-su-6). Uguale o inferiore al numero specificato significa che la probabilità si verifica.</p><h2>Statistiche del Personaggio</h2><p><strong>Genìa:</strong> Umano o un altro tipo di creatura fantastica intelligente che abita il Dolmenwood.</p><p><strong>Classe:</strong> Un ruolo o professione avventurosa.</p><p><strong>Livello:</strong> L'esperienza di un personaggio come avventuriero. I personaggi partono dal Livello 1 e avanzano attraverso avventure riuscite.</p><p><strong>Allineamento:</strong> Orientamento morale di base, che determina come certa magia influenza un personaggio.</p><p><strong>Caratteristiche:</strong> I personaggi sono valutati con un punteggio da 3 a 18 in Forza, Intelligenza, Saggezza, Destrezza, Costituzione e Carisma. A ciascun punteggio è associato un Modificatore di Caratteristica da –3 a +3, che si applica a varie azioni.</p><p><strong>Classe Armatura (CA):</strong> La capacità di evitare danni in combattimento. La CA è determinata dall'armatura del personaggio (CA 10 se senza armatura) più il suo Modificatore di Destrezza.</p><p><strong>Punti Ferita (PF):</strong> La capacità di evitare di morire. Quando un personaggio subisce danno, il suo totale attuale di Punti Ferita si riduce. Se questo numero raggiunge 0, il personaggio muore. Il riposo ripristina i PF persi, fino al massimo del personaggio: 1 PF per una buona notte di riposo, [[/r 1d3]] PF per una giornata intera di riposo.</p><p><strong>Attacco (Att.):</strong> La capacità di colpire i nemici in combattimento. Si aggiunge ai Tiri per Colpire (vedi sotto).</p><p><strong>Velocità:</strong> Il numero di piedi che un personaggio può muovere a ogni Round (circa 10 secondi) in combattimento.</p><p><strong>Resistenza alla Magia (RM):</strong> Un modificatore applicato quando un personaggio cerca di resistere a magia dannosa.</p><p><strong>Bersagli Salvezza:</strong> La capacità di evitare diversi tipi di effetti pericolosi o dannosi, indicata come un numero bersaglio da eguagliare o superare su [[/r 1d20]]. Esistono 5 categorie: Sventura, Raggio, Blocco, Esplosione, Incantesimo (abbreviate S R B E I).</p><p><strong>Bersagli Abilità:</strong> Abilità in compiti avventurosi specializzati, indicata come un numero bersaglio da eguagliare o superare su [[/r 1d6]].</p><h2>Tempo</h2><p>Il tempo di gioco si misura in <strong>Turni</strong> (circa 10 minuti) quando si esplora un sito d'avventura e <strong>Round</strong> (circa 10 secondi) durante il combattimento.</p><h2>Regole Fondamentali del Gioco</h2><h3>Prove di Caratteristica</h3><p>Determinano se un personaggio ha successo in un compito impegnativo legato a una delle sue Caratteristiche innate.</p><p><strong>Tiro:</strong> Tira [[/r 1d6]] e aggiungi il Modificatore della Caratteristica testata. Se il risultato eguaglia o supera un numero bersaglio di 4, la prova ha successo.</p><p><strong>1 e 6:</strong> Un tiro di 1 naturale fallisce sempre e un tiro di 6 naturale ha sempre successo, a prescindere dai modificatori.</p><h3>Tiri per Colpire</h3><p>Determinano se un attaccante mette a segno un colpo.</p><p><strong>Tiro:</strong> Tira [[/r 1d20]], aggiungendo l'Attacco del personaggio, più il suo Modificatore di Forza per gli attacchi in mischia o il suo Modificatore di Destrezza per gli attacchi a distanza. Se il risultato eguaglia o supera la Classe Armatura del difensore, l'attacco va a segno. Effettua un Tiro di Danno.</p><p><strong>1 e 20:</strong> Un tiro di 1 naturale fallisce sempre e un tiro di 20 naturale ha sempre successo, a prescindere dai modificatori.</p><h3>Tiri di Danno</h3><p>Determinano il numero di Punti Ferita persi dal bersaglio di un Tiro per Colpire riuscito.</p><p><strong>Tiro:</strong> Tira il dado indicato per l'arma usata, aggiungendo il Modificatore di Forza del personaggio per gli attacchi in mischia.</p><p><strong>Attacchi senza armi:</strong> Pugni, calci e simili infliggono [[/r 1d2]] danni, più il Modificatore di Forza.</p><h3>Tiri Salvezza</h3><p>Determinano se un personaggio evita un effetto pericoloso o dannoso, per esempio il canto letale di una banshee o il soffio acido di un viverna. Esistono 5 Categorie di Tiro Salvezza, ciascuna tirata per un diverso tipo di pericolo: Sventura, Raggio, Blocco, Esplosione, Incantesimo (abbreviate S R B E I).</p><p><strong>Tiro:</strong> Tira [[/r 1d20]], mirando a eguagliare o superare il Bersaglio Salvezza del personaggio per la Categoria di Tiro Salvezza applicabile.</p><p><strong>Magia:</strong> Per i Tiri Salvezza contro effetti di origine magica, aggiungi il Modificatore di Saggezza del personaggio.</p><p><strong>1 e 20:</strong> Un tiro di 1 naturale fallisce sempre e un tiro di 20 naturale ha sempre successo, a prescindere dai modificatori.</p><h3>Prove di Abilità</h3><p>Determinano se un personaggio ha successo in un compito impegnativo legato a un'abilità avventurosa specializzata. Gli usi delle varie abilità sono descritti a @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.8FVlwfkh4TTlTdyd]{Abilità}.</p><p><strong>Tiro:</strong> Tira [[/r 1d6]]. Se il risultato eguaglia o supera il Bersaglio Abilità dell'abilità testata, la prova ha successo</p><p><strong>1 e 6:</strong> Un tiro di 1 naturale fallisce sempre e un tiro di 6 naturale ha sempre successo, a prescindere dai modificatori.</p>"
+      },
+      "Pre-Generated Characters": {
+       "name": "Personaggi Pre-Generati",
+       "text": "<p class=\"subtitle\">Una selezione di sei avventurieri pronti da giocare tra cui i giocatori possono scegliere.</p><h2>Bertha Candleswick</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Bertha Candleswick\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-bertha-candleswick.webp\"><strong>Chierico Umano, Livello 1</strong> — @UUID[Actor.Lm4HldViCKGDvXUO]{Bertha Candleswick}</p><p><em>Sei fuggita dalle cure di tuo padre, un cavaliere malvagio e infame, per diventare accolta dell'Ordine Sacro di San Faxis. Ora viaggi per terre selvagge, intenzionata ad aiutare i bisognosi, uccidere mostri e, già che ci sei, assaggiare le birre locali.</em></p><p><strong>Allineamento:</strong> Legale — <strong>Linguaggi:</strong> Pianese, Liturgico</p><p><strong>For</strong> 14 <strong>Int</strong> 8 <strong>Sag</strong> 14 <strong>Des</strong> 10 <strong>Cos</strong> 11 <strong>Car</strong> 14</p><p><strong>CA</strong> 16 <strong>PF</strong> 4 <strong>Att</strong> +0 <strong>Velocità</strong> 20 <strong>RM</strong> +1 <strong>Tiri Salvezza</strong> D11 R12 H13 B16 S14</p><p><strong>Equipaggiamento:</strong> Corazza di piastre; Spada lunga (1d8 danni); Mazza (1d6 danni); Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; 3 torce; Martello piccolo; 12 chiodi di ferro; Sacco a pelo; Cuscino profumato (vedi note). 11 mo.</p><h2>Brom Fraggleton</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Brom Fraggleton\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-brom-fraggleton.webp\"><strong>Guerriero Umano, Livello 1</strong> — @UUID[Actor.RF5EoxrA6HEy4UNB]{Brom Fraggleton}</p><p><em>Hai passato 10 anni come eremita in una grotta, a rimuginare su un vecchio libro di preghiere, prima di concludere che non credevi davvero in Dio. Tornato dalla tua famiglia, hai trovato il tuo villaggio raso al suolo e hai intrapreso la vita del mercenario errante.</em></p><p><strong>Allineamento:</strong> Neutrale — <strong>Linguaggi:</strong> Pianese</p><p><strong>For</strong> 12 <strong>Int</strong> 6 <strong>Sag</strong> 11 <strong>Des</strong> 15 <strong>Cos</strong> 13 <strong>Car</strong> 8</p><p><strong>CA</strong> 16 <strong>PF</strong> 7 <strong>Att</strong> +1 <strong>Velocità</strong> 20 <strong>RM</strong> +0 <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Equipaggiamento:</strong> Corazza di maglia; Scudo; Spada lunga (1d8 danni); Lancia (1d6 danni); Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; 3 torce; Mazza da demolizione; Piede di porco; Effigie d'argilla (vedi altre note). 9 mo.</p><h2>Frate Guillem Dunwaller</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Brother Guillem Dunwaller\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-brother-guillem-dunwaller.webp\"><strong>Frate Umano, Livello 1</strong> — @UUID[Actor.istUlR2Em0ssP2Bl]{Frate Guillem Dunwaller}</p><p><em>Rimasto orfano da bambino, sei cresciuto lavando boccali nel Rifugio di San Clavio. Da adulto, ti sei votato alla vita del frate errante, con l'obiettivo di esplorare tutto il Dolmenwood, catalogarne la profusione di funghi bizzarri e conversare con le fate.</em></p><p><strong>Allineamento:</strong> Neutrale — <strong>Linguaggi:</strong> Pianese, Liturgico, Silvano</p><p><strong>For</strong> 7 <strong>Int</strong> 14 <strong>Sag</strong> 15 <strong>Des</strong> 10 <strong>Cos</strong> 15 <strong>Car</strong> 12</p><p><strong>CA</strong> 12 <strong>PF</strong> 4 <strong>Att</strong> +0 <strong>Velocità</strong> 40 <strong>RM</strong> +1 <strong>Tiri Salvezza</strong> D11 R12 H13 B16 S15</p><p><strong>Equipaggiamento:</strong> Bastone (1d4 danni); Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; Lanterna; 2 ampolle d'olio; Salsiccia speziata lunga un piede. 7 mo.</p><h2>Merrild Bockstump</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Merrild Bockstump\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-merrild-bockstump.webp\"><strong>Mago Breggolo, Livello 1</strong> — @UUID[Actor.iiGFKltDVDTNEln2]{Merrild Bockstump}</p><p><em>Apprendista presso gli stregoni malvagi di Lord Malbelato nel villaggio di Shagsend, sei fuggito nella notte dopo aver truffato i tuoi maestri del loro denaro in una partita a dadi ubriaca. Da allora porti il cappuccio basso in presenza di altri breggoli.</em></p><p><strong>Allineamento:</strong> Neutrale — <strong>Linguaggi:</strong> Pianese, Belaccio, Caprizio</p><p><strong>For</strong> 15 <strong>Int</strong> 15 <strong>Sag</strong> 13 <strong>Des</strong> 8 <strong>Cos</strong> 17 <strong>Car</strong> 6</p><p><strong>CA</strong> 10 <strong>PF</strong> 5 <strong>Att</strong> +0 <strong>Velocità</strong> 40 <strong>RM</strong> +1 <strong>Tiri Salvezza</strong> D14 R14 H13 B16 S14</p><p><strong>Equipaggiamento:</strong> Pugnale (1d4 danni); Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; Libro degli incantesimi; 3 torce; Inchiostro e penna; 5 fogli di carta; Gomitolo di spago (30 m); Fischietto di latta (vedi altre note). 12 mo.</p><h2>Ombra-del-Lamento-del-Dolore</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Shadow-of-Sorrow’s-Lament\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-shadow-of-sorrows-lament.webp\"><strong>Ladro Elfo, Livello 1</strong> — @UUID[Actor.ypxnf7Nvu9PNIOip]{Ombra-del-Lamento-del-Dolore}</p><p><em>Esiliato dal tuo regno natale della Terra delle Fate per aver tradito il tuo signore, l'enigmatico Duca Che Custodisce i Sogni, vaghi per il mondo mortale. Hai scoperto un piacere nel Dolmenwood: spezzare i cuori dei mortali.</em></p><p><strong>Allineamento:</strong> Caotico — <strong>Linguaggi:</strong> Pianese, Caprizio, Silvano</p><p><strong>For</strong> 14 <strong>Int</strong> 15 <strong>Sag</strong> 7 <strong>Des</strong> 16 <strong>Cos</strong> 9 <strong>Car</strong> 9</p><p><strong>CA</strong> 14 <strong>PF</strong> 3 <strong>Att</strong> +0 <strong>Velocità</strong> 30 <strong>RM</strong> +1 <strong>Tiri Salvezza</strong> D13 R14 H13 B15 S15</p><p><strong>Equipaggiamento:</strong> Armatura di cuoio; Pugnale (1d4 danni); Arco corto (1d6 danni); 20 frecce; Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; Corda di 15 m; Rampino; Arnesi da scasso; Bottiglia di vino (vedi altre note). 12 mo.</p><h2>Squib Oddpolyp</h2><p><img class=\"monster-image float-right dolmenwood-art\" alt=\"Squib Oddpolyp\" src=\"systems/dolmenwood/assets/quickstart/qs-portrait-squib-oddpolyp.webp\"><strong>Cacciatore Muschiolino, Livello 1</strong> — @UUID[Actor.vdqbHUaeVz62g7CD]{Squib Oddpolyp}</p><p><em>Sei cresciuto tra coltivatori di vesce nelle umide contrade del Pacciameto. Visitando un oracolo delle muffe, hai avuto la visione di diventare un ricco proprietario di taverna, distillando il tuo liquore di lievito speciale. Hai lasciato il tuo villaggio per cercare fortuna.</em></p><p><strong>Allineamento:</strong> Neutrale — <strong>Linguaggi:</strong> Pianese, Pacciamese</p><p><strong>For</strong> 11 <strong>Int</strong> 10 <strong>Sag</strong> 15 <strong>Des</strong> 8 <strong>Cos</strong> 15 <strong>Car</strong> 12</p><p><strong>CA</strong> 12 <strong>PF</strong> 8 <strong>Att</strong> +1 <strong>Velocità</strong> 30 <strong>RM</strong> +1 <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Equipaggiamento:</strong> Armatura di corteccia; Spada corta (1d6 danni); Fionda (1d4 danni); 20 frecce; Borsello da cintura; 2 razioni conservate; Borraccia; Scatola dell'acciarino; Lanterna; 1 ampolla d'olio; Vasetto di olio da massaggio al formaggio blu. 11 mo.</p>"
+      },
+      "Magic": {
+       "name": "Magia",
+       "text": "<p class=\"subtitle\">Le capacità soprannaturali di chierici, frati e maghi.</p><p>Dalle sante benedizioni dei cento santi ai capricciosi sortilegi delle fate e alle formule arcane dei maghi, strani poteri abbondano nel Dolmenwood.</p><p><strong>Linea di vista:</strong> Salvo diversa indicazione, il bersaglio previsto di un incantesimo (una specifica creatura, oggetto o area) deve essere visibile all'incantatore.</p><h2>Magia Arcana</h2><p>Le arti dei maghi, apprese con studio esoterico e pratica ardua.</p><p><strong>Memorizzare incantesimi:</strong> Dopo una notte di riposo, un mago può passare 1 ora in studio silenzioso per memorizzare incantesimi dai suoi libri degli incantesimi. Un mago di Livello 1 può memorizzare un incantesimo dai suoi libri degli incantesimi.</p><p><strong>Lanciare incantesimi:</strong> Un incantesimo arcano memorizzato si lancia replicando con precisione una specifica serie di gesti della mano e parole mistiche. Quando un incantesimo viene lanciato, l'impronta di energia magica viene cancellata dalla mente dell'incantatore finché non viene memorizzato di nuovo (dopo una notte di riposo).</p><p><strong>Libertà:</strong> Il personaggio deve essere in grado di parlare e deve avere una mano libera.</p><h2>Incantesimi Arcani</h2><p>Il libro degli incantesimi <em>Illuminazioni di Smythe</em> (posseduto da Merrild Bockstump) contiene i seguenti incantesimi.</p><h3>Decifrare</h3><p>Per 2 Turni, qualsiasi scritto su cui passi la mano brilla e si trasforma nella lingua pianese comune. Lo scritto trasformato ritorna normale quando l'incantesimo termina.</p><h3>Incendiare / Estinguere</h3><p>Quando lanciato, scegli di incendiare o estinguere:</p><p><strong>Incendiare:</strong> Un flusso di scintille colpisce un bersaglio entro 9 m, accendendo una fonte di luce o infliggendo 1 danno (il bersaglio può <strong>[Tiro Salvezza Contro Raggio](save:ray)</strong> evitarlo).</p><p><strong>Estinguere:</strong> Zefiri vorticanti spengono una fiamma (fino alla dimensione di una torcia) entro 9 m. Se la fiamma è tenuta da una creatura, questa può <strong>[Tiro Salvezza Contro Incantesimo](save:spell)</strong> resistere.</p><h3>Scheggia di Ioun</h3><p>Una scheggia luminosa di cristallo dai colori vividi orbita attorno alla tua testa per 2 Turni. In qualsiasi momento puoi ordinarle di sparare a un bersaglio entro 36 m. Colpisce infallibilmente (nessun Tiro per Colpire o Tiro Salvezza) e infligge [[/r 1d6+1]] danni. Una volta sparata, la scheggia viene distrutta.</p><h2>Magia Sacra</h2><p>Gli incantesimi concessi ai devoti seguaci della Chiesa Pluritina.</p><p><strong>Pregare per gli incantesimi:</strong> Dopo una notte di riposo, un incantatore sacro può passare 1 ora in preghiera silenziosa per ricevere la benedizione di un particolare santo. Un frate di Livello 1 può pregare per un incantesimo, scelto dall'elenco sottostante.</p><p><strong>Lanciare incantesimi:</strong> Un incantesimo sacro concesso può essere lanciato recitando una preghiera nella lingua liturgica. Quando un incantesimo viene lanciato, la benedizione del santo scade finché non viene concessa di nuovo.</p><p><strong>Parlato:</strong> Il personaggio deve essere in grado di parlare.</p><h2>Incantesimi Sacri</h2><h3>Soffio di Santa Gigliola: Guarigione Minore</h3><p>Cura istantaneamente [[/r 1d6+1]] PF a una creatura vivente che tocchi.</p><h3>Parola di San Benestre: Mantello di Protezione</h3><p>Ottieni un bonus di +1 alla CA e ai Tiri Salvezza quando sei attaccato da creature Caotiche. Le creature create o evocate dalla magia non possono attaccarti in mischia, a meno che tu non le attacchi. Dura 12 Turni.</p><h3>Benedizione di San Foggarzio: Luce</h3><p>Evoca un bagliore dorato che illumina un'area di 4,5 m di raggio. Dura 12 Turni.</p><h3>Saggezza di San Tormaso: Individuazione del Magico</h3><p>La magia entro 18 m da te brilla. Dura 2 Turni.</p><h2>Scacciare i Non-Morti</h2><p>Chierici e frati possono tentare di scacciare i mostri non-morti mostrando il loro simbolo sacro e invocando la potenza dell'Unico Vero Dio.</p><p><strong>Gittata:</strong> I non-morti devono essere entro 9 m. I non-morti nascosti (ad es. dietro porte o in casse) non sono influenzati.</p><p><strong>Tiro:</strong> Tira [[/r 2d6]], sottraendo 2 per ogni Livello dei mostri non-morti superiore a 1 (ad es. sottrai 4 per non-morti di Livello 3). Il tiro modificato determina l'effetto.</p><p><strong>Frequenza d'uso:</strong> Un tentativo per Turno.</p><h3>Risultati di Scacciare i Non-Morti</h3><table><thead><tr><th>Tira</th><th>Effetto</th></tr></thead><tbody><tr><td><strong>4 o meno</strong></td><td>Nessuna</td></tr><tr><td><strong>5–6</strong></td><td>[[/r 2d4]] non-morti storditi (incapaci di agire) per 1 Round</td></tr><tr><td><strong>7–12</strong></td><td>[[/r 2d4]] non-morti in fuga per 1 Turno</td></tr></tbody></table>"
+      },
+      "Skills": {
+       "name": "Abilità",
+       "text": "<p class=\"subtitle\">Azioni avventurose comuni e addestramento specializzato posseduto da alcune Classi.</p><p>Le Prove di Abilità si usano per determinare il successo in varie sfide avventurose comuni. Solo i personaggi con un'abilità elencata sulla propria scheda possono tentarla. Per esempio, un ladro può tentare Scassinare, mentre gli altri personaggi no.</p><p><strong>Tiro:</strong> @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.wKXecJ2zBpYbp0YM]{Vedi Regole Fondamentali}.</p><p><strong>Riprovare:</strong> Salvo diversa indicazione per un'abilità specifica, le prove fallite possono essere ripetute liberamente.</p><p><strong>Tiri dell'Arbitro:</strong> L'Arbitro dovrebbe tirare le Prove di Individuazione del Magico, Ascoltare e Cercare per conto dei giocatori, così che i giocatori non sappiano se la prova è fallita o se semplicemente non c'è nulla da trovare.</p><h2>Prontezza</h2><p>Effettua una <strong>Prova di Prontezza</strong> per agire normalmente in un Round di Sorpresa. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.U0lHH7E917TC6imv]{Vedi Combattimento}.</p><h2>Arrampicarsi sulle Pareti</h2><p>Effettua una <strong>Prova di Arrampicarsi sulle Pareti</strong> per scalare superfici verticali o molto ripide con pochi appigli, senza alcuna attrezzatura da scalata speciale.</p><p><strong>Fallimento:</strong> Il personaggio non fa progressi.</p><p><strong>1 naturale:</strong> Con un tiro di 1 naturale, il personaggio deve <strong>[Tiro Salvezza Contro Sventura](save:doom)</strong> o cade a metà del tragitto, subendo [[/r 1d6]] danni per ogni 3 m di caduta.</p><p><strong>Nuovi tentativi:</strong> Ogni tentativo successivo richiede 1 Turno.</p><p><strong>Arrampicate più semplici:</strong> I personaggi con l'abilità Arrampicarsi sulle Pareti riescono automaticamente nelle arrampicate più semplici (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Arrampicarsi e Cadere}), senza tirare.</p><h2>Decifrare Documenti</h2><p>Effettua una <strong>Prova di Decifrare Documenti</strong> per comprendere il senso di un testo non magico in una lingua che il personaggio non parla, decifrare un codice o identificare punti di riferimento etichettati in modo criptico su una mappa.</p><p><strong>Nessun nuovo tentativo:</strong> Solo una volta per documento.</p><h2>Individuazione del Magico</h2><p>Impiega 1 Turno ed effettua una <strong>Prova di Individuazione del Magico</strong> per tentare di individuare incantamenti intrecciati in un oggetto, luogo o creatura che stai toccando.</p><h2>Disarmare Meccanismi</h2><p>Impiega 1 Turno usando arnesi da scasso ed effettua una <strong>Prova di Disarmare Meccanismi</strong> per tentare di disarmare un complesso meccanismo a orologeria nascosto in una serratura, un coperchio, una maniglia o simili.</p><p><strong>1 naturale:</strong> Con un tiro di 1 naturale, il personaggio deve <strong>[Tiro Salvezza Contro Sventura](save:doom)</strong> o far scattare accidentalmente la trappola.</p><h2>Prestidigitazione</h2><p>Effettua una <strong>Prova di Prestidigitazione</strong> per tentare di rubare un piccolo oggetto in possesso di un'altra creatura o compiere un gioco di destrezza, come nascondere un piccolo oggetto nel palmo o versare del veleno in una bevanda.</p><p><strong>Difficoltà:</strong> –1 di penalità per ogni tre Livelli della vittima o di chi osserva (ad es. un bersaglio di Livello 6 impone una penalità di –2).</p><p><strong>1 naturale:</strong> Con un tiro di 1 naturale, il personaggio deve <strong>[Tiro Salvezza Contro Sventura](save:doom)</strong> per evitare di essere notato.</p><h2>Ascoltare</h2><p>Impiega 1 Turno ed effettua una <strong>Prova di Ascoltare</strong> per tentare di sentire creature dall'altra parte di una porta.</p><h2>Scassinare</h2><p>Impiega 1 Turno usando arnesi da scasso ed effettua una <strong>Prova di Scassinare</strong> per tentare di aprire una serratura senza la chiave.</p><h2>Cercare</h2><p>Impiega 1 Turno ed effettua una <strong>Prova di Cercare</strong> per cercare in un oggetto o in un'area di 3 m × 3 m caratteristiche nascoste (ad es. trappole, porte segrete, scomparti nascosti, ecc.).</p><h2>Pedinare</h2><p>Funziona come Furtività (vedi sotto), ma opera solo nelle terre selvagge (cioè non al chiuso).</p><h2>Furtività</h2><p><strong>Nascondersi:</strong> Effettua una <strong>Prova di Furtività</strong> per rimanere non individuato quando le ombre sono l'unica copertura disponibile. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Vedi Nascondersi e Imboscate}.</p><p><strong>Sgattaiolare:</strong> Se un Tiro Sorpresa indica che il gruppo del personaggio è stato individuato, effettua una <strong>Prova di Furtività</strong> per rimanere non individuato. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Vedi Sgattaiolare}.</p><h2>Seguire Tracce</h2><p>Impiega 1 Turno ed effettua una <strong>Prova di Seguire Tracce</strong> per tentare di trovare tracce lasciate da creature in un'area di 9 m × 9 m nelle terre selvagge (cioè non al chiuso). Se la prova ha successo, il personaggio conosce il tipo di creature che hanno lasciato le tracce e può seguirle.</p><p><strong>Modificatori:</strong> L'Arbitro può specificare modificatori situazionali in base alle condizioni, per esempio: +1 per terreno soffice, –1 per terreno duro; +1 per tracce lasciate da un gruppo di 10 o più creature; –2 per tentativi attivi di coprire le tracce; –1 per ogni giorno trascorso da quando sono state lasciate, –1 per ogni ora di pioggia o neve; –1 per scarsa illuminazione.</p><p><strong>Nessun nuovo tentativo:</strong> Solo una volta per luogo.</p>"
+      },
+      "Exploration": {
+       "name": "Esplorazione",
+       "text": "<p class=\"subtitle\">Regole per gestire le situazioni avventurose più comuni.</p><div class=\"boxed-text\"><h4>Procedura di Esplorazione per Turno (~10 Minuti)</h4><p><strong>1.  Descrizione:</strong> L'Arbitro descrive la situazione, raffigurando l'ambiente, eventuali personaggi, mostri, pericoli o oggetti presenti, e annotando odori, suoni e così via evidenti.</p><p><strong>2. Chiarimento:</strong> I giocatori possono porre domande all'Arbitro per chiarire qualsiasi elemento descrittivo che non sia loro chiaro.</p><p><strong>3. Decidi le azioni:</strong> Il gruppo decide cosa fare (ad es. muoversi, cercare, ascoltare, entrare in stanze).</p><p><strong>4. Eventi casuali:</strong> L'Arbitro effettua un controllo per incontri o eventi casuali (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.GlO9vKCRAG0tzRkh]{Interno della Casetta}).</p><p><strong>5. Descrizione:</strong> L'Arbitro descrive cosa succede. Se si incontrano creature, segui la procedura descritta in <em><strong>@UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.exB7FvXNYZH0tEhr]{Incontri}</strong></em>.</p><p><strong>6. Fine del Turno:</strong> È passato 1 Turno. Tieni traccia delle fonti di luce e della durata degli incantesimi.</p></div><h2>Olio Incendiario</h2><p>Oltre al loro normale uso come combustibile per lanterne, le ampolle d'olio possono essere usate offensivamente.</p><p><strong>Lancio:</strong> Un'ampolla può essere lanciata come attacco a distanza (portata 3 m/ 9 m/ 15 m), bagnando una creatura in caso di colpo riuscito. Quando è accesa (ad es. con una torcia), l'olio infligge [[/r 1d8]] danni, più altri [[/r 1d8]] danni il Round di combattimento successivo.</p><p><strong>Pozzanghere:</strong> Versare un'ampolla d'olio sul terreno crea una pozza di 0,9 m di diametro. Se accesa, brucia per 1 Turno. Le creature che attraversano le fiamme subiscono [[/r 1d8]] danni.</p><h2>Arrampicarsi e Cadere</h2><p>I personaggi possono compiere arrampicate banali in situazioni non concitate senza tirare (ad es. arrampicarsi sui rami bassi di un albero). In situazioni più difficili o tese, l'Arbitro può richiedere una <strong>Prova di Destrezza</strong>. Se la prova fallisce, il personaggio cade a metà del tragitto, subendo [[/r 1d6]] danni per ogni 3 m di caduta.</p><h2>Oscurità e Cecità</h2><p>I personaggi saggi portano con sé illuminazione, magica o mondana, quando esplorano di notte o nel sottosuolo. Le tipiche fonti di luce consentono la visione normale entro un raggio di 9 m.</p><p><strong>Luce fioca:</strong> In condizioni di luce fioca (ad es. di notte senza fonte di luce), i personaggi subiscono una penalità di –2 ai Tiri per Colpire e si muovono a Velocità dimezzata.</p><p><strong>Oscurità totale o cecità:</strong> I personaggi immersi nell'oscurità o improvvisamente accecati subiscono una penalità di –4 ai Tiri per Colpire, alla Classe Armatura e ai Tiri Salvezza e hanno Velocità 10.</p><h2>Porte</h2><p>Le porte sono un ostacolo comune nei dungeon e negli spazi chiusi, limitando vista e accesso. Inoltre, le porte possono essere bloccate o nascoste alla vista.</p><h3>Porte Segrete</h3><p>Sia abilmente integrate nella muratura che nascoste sotto un manto di muschio, alcune porte non si vedono a una semplice occhiata. La ricerca di porte segrete è trattata in @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Caratteristiche Nascoste}.</p><h3>Porte Bloccate</h3><p>Se non si trova la chiave giusta, una porta bloccata può essere aperta con la magia (ad es. la capacità di cantare le serrature di un muschiolino), scassinata da un ladro o sfondata.</p><p><strong>Sfondamento:</strong> Una <strong>Prova di Forza</strong>riuscita, l'uso di un attrezzo (ad es. un'ascia o un piede di porco) e 1 Turno di sforzo di solito bastano per sfondare o forzare una tipica porta di legno. A discrezione dell'Arbitro, il rumore prodotto può innescare un controllo aggiuntivo per eventi casuali (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.GlO9vKCRAG0tzRkh]{Interno della Casetta}).</p><h3>Ascoltare alle Porte</h3><p>La maggior parte delle porte non blocca i rumori forti e evidenti. I personaggi possono tentare di individuare la presenza di creature in attesa silenziosa oltre una porta chiusa premendo l'orecchio contro di essa per ascoltare. L'Arbitro tira allora una <strong>Prova di Ascoltare</strong> (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.8FVlwfkh4TTlTdyd]{Abilità}).</p><p><strong>Più personaggi:</strong> Se lo spazio lo consente, più personaggi possono ascoltare alla stessa porta. Fino a 2 personaggi possono ascoltare contemporaneamente a una porta tipica.</p><p><strong>Mostri silenziosi:</strong> Alcuni mostri (ad es. i non-morti) non possono essere individuati ascoltando.</p><h2>Punti Esperienza (PX)</h2><p>Dopo un'avventura, l'Arbitro assegna PX al gruppo in base ai seguenti fattori:</p><p><strong>Tesoro:</strong> Il gruppo guadagna 1 PX per 1 moneta d'oro di valore del tesoro recuperato.</p><p><strong>Nemici sconfitti:</strong> Il gruppo guadagna PX per ogni nemico sconfitto (cioè ucciso, superato in astuzia, catturato, messo in fuga, ecc.). I PX assegnati per una creatura sono elencati nel suo blocco statistiche.</p><h3>Dividere i PX del Gruppo</h3><p>Tutti i PX assegnati al gruppo sono divisi equamente tra tutti i membri del gruppo sopravvissuti all'avventura.</p><h2>Caratteristiche Nascoste</h2><p>Le caratteristiche nascoste spesso possono essere trovate semplicemente descrivendo le azioni dei personaggi: per esempio, un personaggio potrebbe sollevare un tappeto e rivelare una botola nascosta. In alternativa, i giocatori possono dichiarare di cercare in un certo oggetto o in un'area di 3 m × 3 m caratteristiche nascoste (ad es. trappole, porte segrete, scomparti nascosti, ecc.). L'Arbitro tira una <strong>Prova di Cercare</strong>.</p><p><strong>Tempo:</strong> Ogni ricerca richiede 1 Turno.</p><p><strong>Più personaggi:</strong> Se lo spazio lo consente, più personaggi possono cercare nello stesso oggetto o area. Fino a 3 personaggi possono cercare contemporaneamente in un'area di 3 m × 3 m.</p><p><strong>Riprovare:</strong> I personaggi possono cercare di nuovo lo stesso oggetto o area tutte le volte che vogliono, ogni tentativo richiede un Turno aggiuntivo.</p><h2>Saltare</h2><p><strong>Salti in lungo:</strong> I personaggi possono saltare attraverso un ruscello, un abisso o una fossa larga fino a 1,5 m con una rincorsa di 6 m: non occorre tirare. Per salti più lunghi fino a 3 m, è necessaria una <strong>Prova di Forza</strong> è necessaria.</p><p><strong>Salti in alto:</strong> I personaggi possono saltare ostacoli alti fino a 0,9 m con una rincorsa di 6 m: non occorre tirare. Per salti più alti fino a 1,5 m, è necessaria una <strong>Prova di Forza</strong> è necessaria.</p><p><strong>Modificatori:</strong> –1 se indossa un'armatura Media (ad es. corazza di maglia), –2 se indossa un'armatura Pesante (ad es. corazza di piastre).</p><h2>Movimento</h2><p>I personaggi si muovono a velocità di esplorazione: 3 volte la loro Velocità in piedi a ogni Turno (oppure fino a 10 volte la loro Velocità attraverso aree già esplorate e completamente mappate).</p><p>Questo ritmo di movimento è cauto e furtivo e non rivela automaticamente la presenza di un gruppo. I personaggi molto carichi devono muoversi particolarmente piano, per evitare che l'armatura o altro equipaggiamento facciano rumore. Ciò è tenuto conto nella Velocità dei personaggi.</p><h2>Interazione Narrativa</h2><p>La procedura di esplorazione di base è il mezzo fondamentale per interagire con il mondo immaginario del gioco. L'Arbitro descrive l'ambiente, i giocatori pongono domande di chiarimento, poi i personaggi agiscono e l'Arbitro giudica cosa succede. A volte serve un tiro di dado, affidando il destino di un personaggio al caso, ma spesso è possibile aggirare i pericoli con l'ingegno, senza alcun tiro casuale.</p><div class=\"boxed-text\"><p><strong>Esempio:</strong> Esplorando un sistema di caverne di grotte incrostate di cristalli, il gruppo si imbatte in un abisso largo 3 m che blocca il passaggio. I giocatori chiedono all'Arbitro se possono saltarlo. Consultando le regole sul salto, l'Arbitro dice che è necessaria una <strong>Prova di Forza</strong> Non apprezzando le probabilità, i giocatori discutono altre soluzioni. La grande statua incontrata in precedenza potrebbe essere trascinata qui e ribaltata attraverso l'abisso come ponte? Potrebbero fissare una corda e un rampino alle rocce dall'altra parte e oscillare per attraversare?</p></div><h2>Furtività</h2><p>Quando due gruppi si avvicinano, c'è la possibilità che uno o entrambi non siano consapevoli della presenza dell'altro. Questo è gestito da un Tiro Sorpresa (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.exB7FvXNYZH0tEhr]{Incontri}).</p><h3>Sgattaiolare</h3><p>Quando si tenta di avvicinarsi furtivamente a una creatura o di superarla di soppiatto, si effettua un Tiro Sorpresa a ogni Round. Se il tiro indica sorpresa, il gruppo furtivo può muoversi per 1 Round senza essere individuato. Altrimenti, il gruppo furtivo viene avvistato.</p><p><strong>Vigilanza:</strong> Se le creature stanno osservando attivamente (ad es. una guardia che fissa immobile un corridoio, senza muoversi), l'Arbitro può stabilire che sia impossibile sgattaiolare. La maggior parte delle creature non può mantenere questo livello di vigilanza a lungo.</p><p><strong>Distrazioni:</strong> Se le creature sono impegnate in qualche attività (ad es. mangiare, conversare) o distratte da un rumore altrove, l'Arbitro può stabilire che la loro probabilità di essere sorprese aumenti.</p><p><strong>Personaggi isolati:</strong> A volte un singolo personaggio (ad es. un ladro o un cacciatore) si separa dal gruppo principale per esplorare in avanscoperta. In questo caso, tratta il personaggio come un gruppo separato con i propri Tiri Sorpresa.</p><h3>Nascondersi e Imboscate</h3><p>Una tattica comune è nascondersi dietro una sorta di copertura per eludere l'individuazione o sorprendere i nemici. La probabilità di essere avvistati da passanti distratti è determinata dalla densità della copertura disponibile, come giudicato dall'Arbitro.</p><p><strong>Copertura completa:</strong> Una creatura completamente nascosta alla vista (ad es. dietro un muro, dentro un armadio, ecc.) passa automaticamente inosservata.</p><p><strong>Copertura parziale:</strong> L'Arbitro dovrebbe giudicare la probabilità che la creatura venga avvistata in base alla densità della copertura, per esempio come un tiro X-su-6.</p><p><strong>Ricerca:</strong> Quanto sopra presuppone che i nemici passino distrattamente vicino al luogo dove una creatura è nascosta. Se un nemico sta cercando attivamente, è solo questione di tempo prima che il nascondiglio venga scoperto.</p><p><strong>Imboscata:</strong> Quando le creature attaccano da un nascondiglio, la probabilità della parte avversaria di essere sorpresa aumenta di 1. Per esempio, la probabilità standard di 2-su-6 di essere sorpresi sale a 3-su-6.</p><div class=\"boxed-text\"><p><strong>Esempio:</strong> Sentendo i passi rimbombanti delle guardie del castello che si avvicinano, una banda di scassinatori si getta rapidamente dietro una copertura. Un personaggio salta dentro un armadio e chiude la porta, un altro si nasconde dietro una tenda, e il terzo si accovaccia dietro una statua in un angolo. L'Arbitro stabilisce che il personaggio nell'armadio passa automaticamente inosservato, il personaggio dietro la tenda ha una probabilità di 1-su-6 di essere avvistato (i piedi sporgono dal basso) e il personaggio dietro la statua ha una probabilità di 3-su-6.</p></div><img class=\"sketch dolmenwood-art centered\" alt=\"Exploration\" src=\"systems/dolmenwood/assets/quickstart/qs-09-exploration-1.webp\">"
+      },
+      "Encounters": {
+       "name": "Incontri",
+       "text": "<p class=\"subtitle\">Quando gli avventurieri incontrano estranei, nemici o mostri nelle terre selvagge.</p><div class=\"boxed-text\"><h4>Sequenza dell'Incontro</h4><p><strong>1. Consapevolezza:</strong> L'Arbitro stabilisce se una delle due parti è già consapevole dell'altra.</p><p><strong>2. Sorpresa:</strong> L'Arbitro effettua un Tiro Sorpresa, se applicabile.</p><p><strong>3. Distanza dell'incontro:</strong> L'Arbitro determina la distanza tra le due parti.</p><p><strong>4. Iniziativa:</strong> Tutte le parti non sorprese tirano [[/r 1d6]] per determinare quale parte agisce per prima. Il risultato più alto agisce per primo. In caso di parità, entrambe le parti agiscono simultaneamente.</p><p><strong>5. Azioni:</strong> Tutte le parti non sorprese decidono come rispondere all'incontro. L'incontro si svolge di conseguenza.</p><p><strong>6. Conclusione:</strong> È passato 1 Turno.</p><h4>Parti</h4><p>Tipicamente in un incontro ci sono due parti: un gruppo di avventurieri PG e un gruppo di PNG o mostri. È possibile avere più di due parti in situazioni in cui si incontrano più gruppi indipendenti.</p></div><h2>Consapevolezza</h2><p>A volte un gruppo è già consapevole della presenza dell'altro, annullando la probabilità di essere sorpreso. L'Arbitro dovrebbe giudicarlo in base alla situazione: ad es. un gruppo che fa molto rumore o porta una luce nel buio di solito rivela la propria presenza agli altri a una certa distanza.</p><h2>Sorpresa</h2><p>Si effettua un Tiro Sorpresa per ogni parte che non sia già consapevole della presenza dell'altra. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Vedi Furtività} per maggiori dettagli sull'evitare l'individuazione.</p><p><strong>Tiri Sorpresa:</strong> Ogni parte inconsapevole della presenza dell'altra tira per vedere se è sorpresa. Un giocatore tira per l'intero gruppo di avventurieri, e l'Arbitro tira per ogni altra parte.</p><p><strong>Probabilità di essere sorpresi:</strong> La probabilità standard che una parte sia sorpresa è 2-su-6. Ciò può essere modificato in certe situazioni. Per esempio, attaccare da un nascondiglio (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Furtività}) aumenta di 1 la probabilità che la parte avversaria sia sorpresa, portandola a 3-su-6.</p><h3>Effetti della Sorpresa</h3><p><strong>Nessuna parte sorpresa:</strong> Nessuna delle due parti ha un vantaggio.</p><p><strong>Una parte sorpresa:</strong> La parte non sorpresa ottiene un vantaggio di 1 Round, durante il quale la parte sorpresa non può agire.</p><p><strong>Entrambe le parti sorprese:</strong> C'è semplicemente una momentanea confusione: nessuna delle due parti ha alcun vantaggio.</p><div class=\"boxed-text\"><h4>Reazioni di Mostri e PNG</h4><p>Le circostanze spesso rendono ovvio come reagirà un mostro o un PNG all'incontro con gli avventurieri. In caso di dubbio, l'Arbitro può tirare [[/r 2d6]] sulla tabella sottostante.</p><p><strong>Carisma:</strong> Quando si parla, il Modificatore di Carisma del PG che parla si applica ai Tiri di Reazione.</p><h3>Reazioni dell'Incontro</h3><table><thead><tr><th>[[/r 2d6]]</th><th>Reazione</th></tr></thead><tbody><tr><td><strong>2 o meno</strong></td><td>Attacchi</td></tr><tr><td><strong>3–5</strong></td><td>Ostile, può attaccare</td></tr><tr><td><strong>6–8</strong></td><td>Incerto, diffidente</td></tr><tr><td><strong>9–11</strong></td><td>Indifferente, può negoziare</td></tr><tr><td><strong>12 o più</strong></td><td>Entusiasta, amichevole</td></tr></tbody></table></div><h2>Azioni</h2><p>I giocatori decidono le proprie azioni e l'Arbitro determina le azioni delle altre parti (vedi <em><strong>Reazioni di Mostri e PNG</strong></em>). Le azioni seguenti sono comuni.</p><h3>Attaccare</h3><p>Se una parte attacca, lancia incantesimi o compie movimenti tattici, segui la procedura descritta in @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.U0lHH7E917TC6imv]{Combattimento}. Usa l'iniziativa tirata per il primo Round di combattimento, ritirando nel secondo e nei Round successivi.</p><h3>Evasione</h3><p>Se una parte desidera evitare un incontro, può tentare di fuggire. La parte avversaria decide se inseguire o meno.</p><p><strong>Sorpresa:</strong> Se non è chiaramente visibile, una parte che ha la sorpresa può evitare del tutto l'incontro tornando indietro, aspettando in silenzio o tentando di sgattaiolare oltre.</p><p><strong>Inseguimento:</strong> Se la parte avversaria decide di dare la caccia, si presume che entrambe le parti stiano correndo, muovendosi a 3 volte la loro Velocità in piedi per Round. Il tempo di gioco procede in Round, tracciando attentamente la posizione delle due parti per determinare le loro posizioni relative.</p><h3>Parlamentare</h3><p>Una parte può tentare di comunicare con l'altra. Se i PG iniziano un incontro con un tentativo di parlamentare, il Carisma del personaggio che parla può influenzare la reazione dell'altra parte. Vedi <em><strong>Reazioni di Mostri e PNG</strong></em>.</p><h3>Attendere</h3><p>Una parte può decidere di attendere per vedere come agisce l'altra, rinunciando di fatto a qualsiasi elemento di sorpresa o iniziativa che potesse avere.</p>"
+      },
+      "Combat": {
+       "name": "Combattimento",
+       "text": "<p class=\"subtitle\">Quando si estraggono le spade e un incontro degenera in violenza.</p><div class=\"boxed-text\"><h4>Procedura di Combattimento per Round (~10 Secondi)</h4><p><strong>1.  Dichiarazioni:</strong> L'intenzione di lanciare un incantesimo o ritirarsi dalla mischia deve essere dichiarata.</p><p><strong>2. Iniziativa:</strong> Ogni parte tira [[/r 1d6]] per determinare quale parte agisce per prima. Il risultato più alto agisce per primo. In caso di parità, entrambe le parti agiscono simultaneamente.</p><p><strong>3.  La parte vincente agisce:</strong> Le azioni dei combattenti della parte vincente sono gestite nella sequenza seguente: <strong>a. Movimento:</strong> I combattenti non possono muoversi quando lanciano un incantesimo. <strong>b. Attacchi a distanza:</strong> Attacchi con armi da tiro o da lancio. <strong>c.  Magia:</strong> Lanciare incantesimi, usare oggetti magici, scacciare i non-morti. <strong>d. Attacchi in mischia:</strong> E altre azioni.</p><p><strong>4. Le altre parti agiscono:</strong> Ripeti i passi 3a–3d per ogni parte, in ordine di iniziativa (dal più alto).</p><p><strong>5.  Morale:</strong> L'Arbitro effettua una Prova di Morale per mostri e PNG, se applicabile.</p><h4>In Mischia</h4><p>Due combattenti sono considerati <em>in mischia</em> se si trovano entro 1,5 m e uno o entrambi hanno effettuato un attacco in mischia contro l'altro.</p></div><h2>Azioni per Round</h2><p>I combattenti possono muoversi e compiere un'azione a ogni Round. Le seguenti contano come azione del combattente per il Round. Per altre azioni, l'Arbitro deve giudicare cosa è fattibile nello spazio di un Round.</p><ul><li>Effettua un attacco.</li><li>Lancia un incantesimo.</li><li>Bevi una pozione.</li><li>Attiva un oggetto magico.</li></ul><p>L'Arbitro può consentire ai combattenti di compiere azioni momentanee (ad es. gridare qualche parola, lasciare cadere un oggetto impugnato) in aggiunta alla loro azione principale per il Round.</p><h2>Movimento</h2><h3>In Mischia</h3><p>I combattenti possono muoversi fino a metà della loro Velocità in piedi per Round.</p><p><strong>Fuggire dalla mischia:</strong> Un combattente che desidera muoversi a più di metà Velocità deve voltarsi e fuggire dalla mischia, rinunciando al proprio attacco per questo Round. Gli avversari in mischia con un combattente in ritirata ottengono un bonus di +2 all'Attacco contro di lui per questo Round e ignorano qualsiasi bonus alla CA dal suo scudo.</p><h3>Fuori dalla Mischia</h3><p>I combattenti possono muoversi fino alla loro Velocità in piedi per Round.</p><p><strong>Fuggire da un incontro:</strong> I combattenti non in mischia possono fuggire da un incontro di combattimento, iniziando il movimento di corsa (3 volte la Velocità in piedi per Round).</p><h2>Attaccare</h2><p>Gli attacchi in mischia sono possibili quando gli avversari sono a 1,5 m o meno l'uno dall'altro. Gli attacchi a distanza sono possibili quando gli avversari sono a più di 1,5 m l'uno dall'altro. @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.wKXecJ2zBpYbp0YM]{Vedi Tiri per Colpire}.</p><p><strong>Numero di attacchi:</strong> I Personaggi Giocanti possono effettuare un attacco per Round. Alcuni mostri possono effettuare più attacchi a ogni Round, come indicato nel loro blocco statistiche.</p><p><strong>Attacchi da dietro:</strong> Annullano i bonus alla CA dagli scudi.</p><p><strong>Portata a distanza:</strong> Le armi a distanza sono elencate con 3 fasce di portata, che determinano un modificatore all'Attacco: Corta: +1, Media: +0, Lunga: –1. Oltre la Lunga: non si può attaccare.</p><p><strong>Copertura a distanza:</strong> L'Arbitro può applicare penalità ai Tiri per Colpire tra –1 e –4 se un bersaglio è nascosto dietro una copertura parziale. Per esempio, un piccolo tavolo può comportare una penalità di –1, un bosco fitto può comportare una penalità di –4. I bersagli dietro una copertura completa non possono essere colpiti.</p><h2>Lanciare Incantesimi in Combattimento</h2><p><strong>Movimento:</strong> I personaggi che lanciano un incantesimo non possono muoversi nello stesso Round.</p><p><strong>Interruzione:</strong> Se un personaggio che lancia un incantesimo viene attaccato con successo o fallisce un Tiro Salvezza prima dell'iniziativa della sua parte, l'incantesimo viene interrotto e si dissipa senza effetto (cancellato dalla memoria dell'incantatore).</p><h2>Morale</h2><p>Se una battaglia volge al peggio, i combattenti possono decidere di ritirarsi, fuggire o arrendersi. I giocatori prendono sempre questa decisione per i propri personaggi, ma l'Arbitro può tirare per determinare se mostri o PNG perdono il morale.</p><p><strong>Prove di Morale:</strong> Tira [[/r 2d6]]. Se il risultato supera il Morale del combattente, il suo morale si spezza e nel Round successivo tenta di arrendersi o fuggire. Altrimenti continua a combattere.</p><p><strong>Una prova per parte:</strong> Tipicamente si effettua una singola Prova di Morale per tutti i membri di una parte, invece di una prova per individuo.</p><p><strong>Quando controllare il Morale:</strong> La prima volta che un combattente della stessa parte viene ucciso, e quando metà della parte è stata uccisa o sconfitta. Per una creatura incontrata da sola, una Prova di Morale dovrebbe essere effettuata quando viene ferita per la prima volta e quando viene ridotta a 1/4 o meno dei Punti Ferita.</p>"
+      },
+      "Credits": {
+       "name": "Crediti",
+       "text": "<p>Versione Luglio 2026</p><p><strong>Scrittura:</strong> Chance Dudinack e Gavin Norman.</p><p><strong>Design dell'avventura:</strong> Chance Dudinack e Brad Kerr.</p><p><strong>Revisione:</strong> Noah Green e Gavin Norman.</p><p><strong>Impaginazione:</strong> Gavin Norman.</p><p><strong>Design visivo:</strong> Vasili Kaliman e Gavin Norman.</p><p><strong>Illustrazione di copertina:</strong> Fran Morton.</p><p><strong>Design della quarta di copertina:</strong> Chandler Kennedy.</p><p><strong>Illustrazioni:</strong> Aaron Howdle, Fran Morton e Letty Wilson.</p><p><strong>Mappa del giocatore di Dolmenwood:</strong> Jonathan Newell, colorata da Zach Kallus.</p><p><strong>Mappe dell'avventura:</strong> Glynn Seal.</p><p><strong>Logo di Dolmenwood:</strong> Tim Hastings (Mindkillerink)</p><p><strong>Playtester:</strong> Simon Barns, Allan Wakefield, Chris S, David M Jacobs, Scott Rinehart, Martin J Kramer, Jacob Densford, Sai Densford, Julia Densford, Hannah Buskirk, Jamie Buskirk, Coulson Hageman, Pete York, Valarie Carlone, Lurch, David Terricciano, Ryan “Jestro” Romero, Benjamin Beucler, KireiGiraffe, Witch, Zandrea “Keezly” Betancourt, Jamie Lawler, Gabriel McLeod-Kerr, Scott Bootman, Daniel Martin, Pat Nebl, Jake Rassack, Jorge Santos, Mikolaj “Behemiel” Kaczmarek, Tricia “Terrasx75” Gross, Olla “Gvalshca” Harabasz e BluesboyVAS.</p><p>Testo, illustrazioni e design © 2026 Necrotic Gnome. Dolmenwood® e tutti i personaggi ed elementi correlati © 2026 Necrotic Gnome. Tutti i diritti riservati.</p>"
+      }
+     }
+    },
+    "BbGTV9re1UrfASrM": {
+     "_id": "BbGTV9re1UrfASrM",
+     "name": "Il Tessitore & i Berretti Rossi",
+     "pages": {
+      "The Weaver & the Redcaps": {
+       "name": "Il Tessitore & i Berretti Rossi",
+       "text": "<p class=\"subtitle\">Una breve avventura che introduce i pericoli del Dolmenwood.</p><p>Griselma Harrow è una tessitrice e ricamatrice di fama locale, dotata del talento fuori dal comune di creare capi magici. Viene spesso incaricata di creare tali capi per molte personalità del Dolmenwood, compresi persino i nobili immortali della Terra delle Fate.</p><p>Di recente è stata contattata dal Principe Cuordimalva, un capriccioso signore fatato che le ha ordinato di fabbricargli un nuovo mantello. Conoscendo la natura crudele di Cuordimalva, Griselma ha rifiutato. Questo ha oltremodo indispettito il Principe, e il vendicativo signore ha inviato una banda di sgherri berretti rossi armati di un sacco di ghiande magiche per costringerla a obbedire.</p><p>I subdoli berretti rossi hanno usato una delle ghiande per far spuntare una quercia sotto la casa di Griselma, sollevandola in aria, e nel caos si sono introdotti e l'hanno catturata. Ora continuano a fare scempio della casetta in rovina, usandola come nascondiglio mentre il loro capo Red Tom tenta di spezzare la volontà di Griselma.</p><h2>I Berretti Rossi</h2><img class=\"monster-image float-right dolmenwood-art\" alt=\"The Weaver &amp; the Redcaps\" src=\"systems/dolmenwood/assets/quickstart/qs-12-the-weaver-the-redcaps-1.webp\"><p><strong>Red Tom:</strong> Voce grave e burbera, un occhio socchiuso. Indossa un cilindro cremisi rattoppato. Capo dei berretti rossi, è concentrato unicamente sulla missione e tiene gli altri in riga a suon di manrovesci.</p><p><strong>Glumgrubber:</strong> Mente semplice, braccia spesse. Indossa una bombetta rosso ciliegia inclinata da un lato. Preferisce risolvere le questioni con la violenza. Nonostante sia il più grande, obbedisce a Red Tom senza fiatare.</p><p><strong>Knicknocker:</strong> Arrogante, allampanato, baffi arricciati. Indossa un fez scarlatto. Il più piccolo dei berretti rossi, usa il suo acuto intelletto per compensare la taglia. Viene maltrattato dagli altri e li detesta in silenzio.</p><p><strong>Hobnob:</strong> Giocoso, sorriso sdentato. Indossa un cappello a calza a strisce rosse e rosa. Ama barzellette e scherzi, e si distrae facilmente. Hobnob si è annoiato di questo incarico e del mondo mortale, e vuole solo che succeda qualcosa di interessante.</p><h3>Tattiche dei Berretti Rossi</h3><p>Se i personaggi fanno molto rumore, c'è una [probabilità di 2-su-6](chance:2) che un berretto rosso vicino venga a indagare. In combattimento, un berretto rosso combatte da solo finché non viene ridotto a metà dei Punti Ferita, punto in cui tenta di fuggire o di chiamare rinforzi se ce ne sono altri nelle vicinanze.</p><p>Se i berretti rossi riescono a mettere fuori combattimento qualche Personaggio Giocante, lo spogliano dei suoi averi e lo portano all' @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.GYhlIh7BVSpSWtTY]{Area 13} per essere legato insieme a Griselma. Se tutti i Personaggi Giocanti vengono messi fuori combattimento, si risvegliano da qualche parte nel bosco vicino 6 Turni dopo, spogliati di armature, armi ed equipaggiamento, con disegni imbarazzanti tracciati sul volto.</p><div class=\"boxed-text\"><h4>Berretto Rosso</h4><p>Banditi fatati agli ordini del Principe Cuordimalva, giunti nel Dolmenbosco per provocare, malmenare e rapinare i mortali. Sembrano umani tarchiati con capelli bianchi, barbe lanose, occhi scintillanti e sorrisi lascivi.</p><div class=\"monster-statblock\"><div class=\"monster-type\"><p><strong>Fata Media—Senziente—Caotica</strong></p></div><div class=\"monster-stats\"><p><strong>Livello</strong> 2 <strong>CA</strong> 14 <strong>PF</strong> [[/r 2d8]] (9) <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Att</strong> 2 clave (+1, [[/r 1d4]] + KO) o filastrocca (sonno) <strong>Velocità</strong> 30 <strong>Morale</strong> 9 <strong>PX</strong> 35</p></div><p><strong>Ferro algido:</strong> In quanto fate, i berretti rossi subiscono 1 punto di danno aggiuntivo quando vengono colpiti da armi di ferro algido.</p><p><strong>KO:</strong> I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.</p><p><strong>Filastrocche (una volta al giorno):</strong> Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa [[/r 1d6]] cadere in un sonno magico i mortali entro 15 m per 6 Turni (<strong>[Tiro Salvezza Contro Incantesimo](save:spell)</strong> per resistere).</p><p><strong>Rapina:</strong> Le vittime svenute vengono derubate dei loro averi (salvo l'argento) e talvolta degli abiti esterni.</p></div></div><h2>Inizia l'Avventura</h2><p>Prima dell'invasione dei berretti rossi, Griselma aveva invitato i Personaggi Giocanti a prendere il tè nella sua casetta. Il suo messaggio diceva che aveva un incarico che richiedeva il loro aiuto e che avrebbe discusso il compenso: vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.RHmVFwlCQrOL4ITS]{Epilogo}Preoccupati dalle voci di banditi che infestano la regione, i personaggi si recano alla casetta di Griselma nel bosco solo per trovare le cose per nulla come previsto. Inizia il gioco a @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.YWuiyXnNiXwQYzkJ]{Area 1}.</p>"
+      },
+      "Glade and Oak": {
+       "name": "Radura e Quercia",
+       "text": "<p><img alt=\"Glade and Oak\" src=\"systems/dolmenwood/assets/quickstart/qs-map-glade-and-oak.webp\"></p>"
+      },
+      "1. Clearing": {
+       "name": "1. Radura",
+       "text": "<div class=\"boxed-text\"><p>Una verdeggiante radura nel bosco. Una quercia alta 18 m si erge da terra soffice e smossa. Gli alberi vicini sono addobbati con matasse di filo colorato. Tre <strong>pecore</strong> camminano pigramente in giro, brucando l'erba. Una casetta dal tetto di paglia è incastrata nella chioma dell'albero, a 12 m di altezza, e una <strong>scala di corda</strong> pende da un ramo vicino, dove siede una piccola persona (<strong>Hobnob</strong>). Una folta copertura di <strong>edera</strong> si arrampica lungo il retro del tronco, conducendo verso la casetta.</p></div><p><strong>Pecore:</strong> Ognuna ha un orecchio intagliato e non si allontana se avvicinata.</p><p><strong>Scala di corda:</strong> Messa qui dai berretti rossi, conduce a @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.t1EwbPrJ9IpXDAF4]{Area 2}. Può essere scalata senza rischi.</p><p><strong>Hobnob:</strong> Indossa visibilmente un cappello a calza a strisce rosse e rosa. È di vedetta ma distratto. Non nota il gruppo a meno che non gli si chiami (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.t1EwbPrJ9IpXDAF4]{Area 2}).</p><p><strong>Edera:</strong> Conduce a @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.SW5jE5kXuICIqHCu]{Area 5}. Può essere scalata senza rischi.</p><div class=\"boxed-text\"><h4>Arrampicarsi sulla Quercia</h4><p>Oltre alle ovvie vie verso la casetta (la scala di corda e l'edera), i personaggi possono arrampicarsi sui rami per raggiungere le Aree 2, 3, 4, 5, oppure le finestre e la porta della casetta.</p><p>In circostanze tranquille, i personaggi possono arrampicarsi sull'albero senza rischi. In circostanze sotto pressione servono l'abilità Arrampicarsi sulle Pareti (nessun tiro richiesto), attrezzatura da scalata (corda, rampini) oppure una <strong>Prova di Destrezza</strong>. Se la prova fallisce, il personaggio cade.</p><p><strong>Combattimento tra i rami:</strong> I combattenti colpiti da un attacco riuscito devono <strong>[Tiro Salvezza Contro Blocco](save:hold)</strong> o cadere.</p><p><strong>Spingere:</strong> I personaggi possono tentare di spingere altri fuori dall'albero: effettua un Tiro per Colpire con una penalità di –4. Se l'attacco ha successo, il bersaglio deve <strong>[Tiro Salvezza Contro Blocco](save:hold)</strong> o cadere.</p><p><strong>Caduta:</strong> Cadere a terra infligge [[/r 2d6]] danni.</p></div>"
+      },
+      "2. Lookout Bough": {
+       "name": "2. Ramo della Sentinella",
+       "text": "<div class=\"boxed-text\"><p>Un ramo grosso e robusto si protende dalla finestra della casetta (@UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.SW5jE5kXuICIqHCu]{Area 5}). Un berretto rosso (<strong>Hobnob</strong>) siede all'estremità, tirando con la fionda agli scoiattoli e ridendo mentre li fa cadere giù tra i rami.</p></div><p><strong>Hobnob:</strong> @UUID[Actor.K6dFhHoAjbMvUG0Q]{Statistiche}, PF 9. Al momento è impegnato a tirare agli scoiattoli. I personaggi hanno una [probabilità di 3-su-6](chance:3) di sorprenderlo se si avvicinano in silenzio.</p><ul><li><strong>Parlare:</strong> Hobnob è annoiato del servizio di guardia e lascerà passare il gruppo se riescono a farlo ridere. Qualsiasi cosa che coinvolga i Personaggi Giocanti che si feriscono o si insultano a vicenda andrà bene.</li><li><strong>Se scoppia il combattimento:</strong> Hobnob mantiene le distanze e attacca con la fionda (attacco a distanza, portata 12 m, danni [[/r 1d3]]).</li></ul>"
+      },
+      "3. Filchcroupes’ Nest": {
+       "name": "3. Nido dei Filchcroupe",
+       "text": "<div class=\"boxed-text\"><p>Un nido d'uccello è incastonato tra i rami dell'albero. <strong>Oggetti lucenti</strong> brillano all'interno.</p></div><p><strong>Avvicinarsi:</strong> 2 filchcroupe (statistiche nella barra laterale, PF 3, 5) volteggiano nei cieli sopra e si gettano sul personaggio per difendere il loro nido (tira sorpresa).</p><p><strong>Osservare:</strong> Un personaggio che si prende il tempo di osservare il nido prima di avvicinarsi vedrà i filchcroupe volteggianti e non sarà sorpreso.</p><p><strong>Oggetti lucenti:</strong> Un medaglione d'oro (200 mo), un anello d'ametista (100 mo) e 50 mo.</p><div class=\"boxed-text\"><h4>Filchcroupe</h4><p>Uccelli aggressivi dal collo lungo, con piume verde e marrone maculate, creste di piume cremisi sul capo e bargigli pendenti. I maschi decorano i nidi con oggetti lucenti e attaccano gli umanoidi per derubarli. Noti per le loro sonore e profonde strombettate.</p><div class=\"monster-statblock\"><div class=\"monster-type\"><p><strong>Animale Piccolo—Intelligenza Animale—Neutrale</strong></p></div><div class=\"monster-stats\"><p><strong>Livello</strong> 1 <strong>CA</strong> 11 <strong>PF</strong> [[/r 1d8]] (4) <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Att</strong> Morso (+0, [[/r 1d3]]) <strong>Volare</strong> 160 <strong>Morale</strong> 9 <strong>PX</strong> 15</p></div><p><strong>Ninnoli lucenti:</strong> [probabilità di 2-su-6](chance:2) di portare 2d6 mo in ninnoli lucenti nella tasca della gola.</p></div></div>"
+      },
+      "4. Tool Shed": {
+       "name": "4. Capanno degli Attrezzi",
+       "text": "<div class=\"boxed-text\"><p>Un piccolo capanno che ondeggia pericolosamente su un ramo.</p></div><p><strong>Dentro:</strong> Una matassa di corda, un sacco di mangime per animali, una pila di legna da ardere, cesoie per pecore e un'ascia.</p><p><strong>Prendere oggetti:</strong> Ogni volta che un oggetto viene estratto, c'è una [probabilità di 1-su-6](chance:1) che il movimento faccia ribaltare il capanno fuori dai rami e cadere a terra. Un personaggio all'interno può saltare facilmente al sicuro sull'albero, ma il capanno viene distrutto.</p>"
+      },
+      "Cottage Interior": {
+       "name": "Interno della Casetta",
+       "text": "<p><img alt=\"Cottage\" src=\"systems/dolmenwood/assets/quickstart/qs-map-cottage.webp\"></p><p>Una casa accogliente con pareti imbiancate a graticcio e un tetto di paglia. Salvo diversa indicazione, tutte le aree sono illuminate da luce naturale durante il giorno.</p><p><strong>Porta d'ingresso:</strong> Pende da un cardine, oscillando con cigolii nella brezza.</p><p><strong>Finestre:</strong> Aperture di 0,6 m × 0,9 m coperte da semplici persiane di legno. Le persiane sono state forzate in apertura dal gigantesco albero, consentendo l'accesso dall'esterno.</p><h3>Eventi Casuali</h3><p>C'è una [probabilità di 1-su-6](chance:1) per Turno che accada un evento mentre i personaggi si trovano nella casetta.</p><p><strong>1.</strong> Un berretto rosso (tira [[/r 1d6]]: 1–2. Hobnob, 3–4. Knicknocker, 5–6. Glumgrubber) che fruga nell'area in cerca di oggetti di valore.</p><p><strong>2.</strong> Un filchcroupe (da @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.aNEssZvWTC5zu3GB]{Area 3}) entra volando da una finestra, attaccando nel panico il personaggio più vicino.</p><p><strong>3.</strong> Una pecora si precipita nella stanza, cercando di liberarsi dei tessuti aggrovigliati che le coprono la testa.</p><p><strong>4.</strong> Una raffica improvvisa di vento investe la casetta. Le assi cigolano mentre l'intera struttura si sposta. Tutti i personaggi <strong>[Tiro Salvezza Contro Blocco](save:hold)</strong> o perdono l'equilibrio e inciampano in una stanza vicina.</p><p><strong>5.</strong> Un gruppo di scoiattoli striduli sfreccia oltre.</p><p><strong>6.</strong> Il suono distante di qualcosa che si rompe, seguito da risate maliziose.</p><img class=\"sketch dolmenwood-art centered\" alt=\"The Weaver &amp; the Redcaps\" src=\"systems/dolmenwood/assets/quickstart/qs-14-the-weaver-the-redcaps-1.webp\">"
+      },
+      "5. Tree-Filled Living Room": {
+       "name": "5. Soggiorno Invaso dall'Albero",
+       "text": "<div class=\"boxed-text\"><p>I mobili sono rotti e gettati da parte, e il pavimento è cosparso di foglie e rametti. Il <strong>tronco</strong> della quercia cresce dritto attraverso il pavimento, con i suoi rami che si torcono tra le pareti. Un <strong>ramo spesso</strong> attraversa una finestra rotta verso l'esterno. Una <strong>sedia</strong> è appoggiata contro una porta (verso @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.E9TK3FFjqieU46EH]{Area 6}), mentre qualcosa bussa dall'altra parte cercando di uscire. Altri <strong>rumori</strong> caotici provengono dal fondo della casa.</p></div><p><strong>Tronco:</strong> L'edera arrampicabile conduce a @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.YWuiyXnNiXwQYzkJ]{Area 1}.</p><p><strong>Ramo spesso:</strong> Conduce a @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.t1EwbPrJ9IpXDAF4]{Area 2}. I personaggi che guardano dalla finestra possono vedere una piccola persona (Hobnob) seduta all'estremità.</p><p><strong>Sedia:</strong> Se rimossa, la porta si spalanca e gli abiti animati (vedi barra laterale) irrompono e attaccano.</p><p><strong>Rumori:</strong> Ceramiche che si frantumano da @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.oQ0GpaREsNHwHJnk]{Area 7} passi e voci soffocate da @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.GYhlIh7BVSpSWtTY]{Area 13}.</p><div class=\"boxed-text\"><h4>Abiti Animati</h4><p>Una massa sventolante di sciarpe, camicette e mutandine. Un tempo assistente magica di Griselma, ora impazzita per lo shock della cattura della sua padrona.</p><div class=\"monster-statblock\"><div class=\"monster-type\"><p><strong>Costrutto Medio—Privo di Ragione—Caotico</strong></p></div><div class=\"monster-stats\"><p><strong>Livello</strong> 1 <strong>CA</strong> 10 <strong>PF</strong> 3 <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Att</strong> Avvolgere (+0, intralciare) <strong>Velocità</strong> 20 <strong>Morale</strong> 5 <strong>PX</strong> 15</p></div><p><strong>Immunità ai danni:</strong> Non ferito da armi contundenti.</p><p><strong>Intralciare:</strong> Intralcia una vittima con un attacco riuscito, infliggendo 1 danno automatico per Round, finché non viene ucciso. Dopo aver intralciato, può attaccare altre vittime, intralciando fino a 3 bersagli alla volta.</p></div></div>"
+      },
+      "6. Cupboard Under the Stairs": {
+       "name": "6. Ripostiglio Sotto le Scale",
+       "text": "<div class=\"boxed-text\"><p>Ingombro di pile di vecchi <strong>vestiti</strong> e pantofole logore. Un <strong>biglietto</strong> è fissato all'interno della porta.</p></div><p><strong>Vestiti:</strong> Cercando si trovano 100 mo in una tasca nascosta di un cappotto e un <em>Mantello del Compagno Cordiale</em> (vedi barra laterale).</p><p><strong>Biglietto:</strong> «Non dimenticare: niente scarpe in casa!»</p>"
+      },
+      "7. Ruined Kitchen": {
+       "name": "7. Cucina in Rovine",
+       "text": "<div class=\"boxed-text\"><p>Posate di legno e ceramiche rotte sono sparse sul pavimento e quasi ogni superficie è schizzata di cibo. Un berretto rosso (<strong>Glumgrubber</strong>) siede sul piano di lavoro di spalle, riempiendosi la faccia di biscotti da un barattolo. <strong>Le Dispense</strong> sono spalancate, con gli sportelli che pendono dai cardini.</p></div><img class=\"monster-image float-right dolmenwood-art\" alt=\"The Weaver &amp; the Redcaps\" src=\"systems/dolmenwood/assets/quickstart/qs-15-the-weaver-the-redcaps-1.webp\"><p><strong>Glumgrubber:</strong> @UUID[Actor.e0gpoV33HRkqXskI]{Statistiche}, PF 12. Affamato di altre \"prelibatezze mortali\".</p><ul><li><strong>Parlare:</strong> Glumgrubber sa di non dover lasciar entrare gente nella casa, ma può essere ingannato con una scusa convincente o una mazzetta di cibo.</li><li><strong>Se scoppia il combattimento:</strong> Salta nelle dispense e provoca i Personaggi Giocanti lanciando loro piatti (attacco a distanza, portata 6 m, danni [[/r 1d3]]).</li></ul><p><strong>Dispense:</strong> Cercando nelle dispense, i Personaggi Giocanti possono trovare argenteria per 100 mo.</p>"
+      },
+      "8. Weaver’s Workshop": {
+       "name": "8. Laboratorio della Tessitrice",
+       "text": "<div class=\"boxed-text\"><p>Colorati <strong>fili e tessuti</strong> intrecciati pendono in anelli dalle travi per tutta la metà occidentale della stanza come una gigantesca ragnatela di stoffa. Oltre a ciò, un grande telaio e un <strong>filatoio</strong> si trovano in fondo alla stanza, e rocchetti di filato sono impilati sugli scaffali.</p></div><p><strong>Mostro nascosto, Knicknocker:</strong> @UUID[Actor.YM8vDL7HouGGcfQu]{Statistiche}, PF 6. Nascosto dietro il telaio, in attesa che i personaggi entrino e cadano nella sua trappola a laccio: vedi <strong>fili e tessuti</strong>.</p><ul><li><strong>Se la sua trappola riesce:</strong> Tenta di rubare oggetti ai personaggi intrappolati, vantandosi della propria genialità e di quanto gli altri berretti rossi saranno gelosi dei suoi nuovi tesori. Knicknocker può essere persuaso a liberare i personaggi intrappolati o persino a schierarsi contro i suoi compagni berretti rossi se i personaggi gli lusingano l'ego.</li><li><strong>Se la trappola fallisce:</strong> Si rannicchia impaurito e chiama aiuto da Glumgrubber (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.oQ0GpaREsNHwHJnk]{Area 7}).</li></ul><p><strong>Fili e tessuti:</strong> Una singola corda annodata di tessuto va dalla ragnatela di stoffa al telaio. <strong>Knicknocker</strong> aspetta che quanti più personaggi possibile entrino tra i fili e poi tira la corda, attivando la trappola: i personaggi devono <strong>[Tiro Salvezza Contro Blocco](save:hold)</strong> o essere issati in aria mentre i fili si stringono attorno alle loro membra.</p><ul><li><strong>Fuggire:</strong> I personaggi intrappolati possono essere liberati tagliando i fili da altri, oppure possono effettuare un'altra <strong>[Tiro Salvezza Contro Blocco](save:hold)</strong> a ogni Round per fuggire.</li></ul><p><strong>Filatoio:</strong> Filo d'oro semiprefilato attraverso di esso. Qualsiasi fibra filata attraverso il filatoio diventa prezioso filato d'oro (ad es. ciuffi di lana da @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.rPGbOS7sMLSprJRr]{Area 10} valgono 50 mo, la barba di un berretto rosso vale 100 mo).</p><div class=\"boxed-text\"><h4>Mantello del Compagno Cordiale</h4><p>Un mantello di lana dall'aspetto normale con una fibbia d'ottone a forma di faccia allegra. Se alla fibbia vengono dati 1 razione di cibo e un sorso di alcol la sera, il mantello produce un calore corroborante per chi lo indossa per tutta la notte. Le condizioni atmosferiche e la mancanza di fuoco o attrezzatura da campeggio non impediscono a chi lo indossa di fare una buona notte di riposo.</p></div>"
+      },
+      "9. Dye Room": {
+       "name": "9. Sala dei Coloranti",
+       "text": "<div class=\"boxed-text\"><p>Tre <strong>barattoli di vetro</strong> stanno precariamente sul bordo di uno scaffale storto, mentre molti altri sono in frantumi sul pavimento. Un'acra miscela di <strong>odori</strong> riempie la stanza, e le pareti sono colorate da pigmenti schizzati.</p></div><p><strong>Barattoli:</strong> Ogni barattolo è contrassegnato con un nome e contiene un colorante per tessuti diverso. Ogni colorante può essere usato per colorare in modo permanente un singolo capo.</p><ul><li><strong>«Mezzanotte»:</strong> Sembra un pezzo di cielo notturno infilato in un barattolo. Nero profondo con mulinelli di blu e viola e stelle scintillanti.</li><li><strong>«Prismatico»:</strong> Passa attraverso tutti i colori dell'arcobaleno, fa male agli occhi guardarlo troppo a lungo.</li><li><strong>«Invisibile»:</strong> Completamente trasparente, il barattolo sembra vuoto. Rende invisibile il tessuto.</li></ul><p><strong>Odori:</strong> Cambiano selvaggiamente a ogni passo fatto nella stanza. Di tutto, dai fiori profumati al pesce bollito e marcio.</p>"
+      },
+      "10. Washroom": {
+       "name": "10. Stanza da Bagno",
+       "text": "<div class=\"boxed-text\"><p>La stanza puzza di muschio animale. Una tinozza di legno piena d'acqua che sciaborda occupa quasi tutto il pavimento. 5 ciuffi di <strong>lana</strong> sono drappeggiati dalle travi.</p></div><p><strong>Lana:</strong> Può essere filata in filo d'oro al filatoio (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.9ZTCf4nf5iSna19Z]{Area 8}). Ogni ciuffo produce filo per un valore di 50 mo.</p>"
+      },
+      "11. Carpeted Hall": {
+       "name": "11. Corridoio con Tappeto",
+       "text": "<div class=\"boxed-text\"><p>Decine di <strong>ricami</strong> pendono alle pareti, ondeggiando al lieve movimento della casetta. Un lungo <strong>tappeto</strong> di lana su misura copre il pavimento. Un paio di <strong>stivaletti</strong> piccoli e infangati giacciono sul pavimento davanti al tappeto.</p></div><p><strong>Ricami:</strong> Raffigurano scene naturali rese con splendidi dettagli. Le immagini si muovono dentro le cornici come se fossero vive: gli uccelli volano in giro e tornano ai loro posatoi, i ruscelli scorrono nelle valli di montagna.</p><p><strong>Tappeto:</strong> Decorato con motivi vorticosi ricamati e immagini di maschere teatrali ridenti.</p><ul><li><strong>Attraversare:</strong> Il tappeto è magico. I personaggi che indossano calzature da esterno e tentano di attraversarlo si ritrovano a non fare alcun progresso, camminando sul posto come su un nastro trasportatore.</li></ul><p><strong>Stivaletti:</strong> Della taglia di un bambino. Sono gli stivaletti di Red Tom, che li ha tolti per superare il tappeto.</p><p><strong>Porta verso @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.GYhlIh7BVSpSWtTY]{Area 13}:</strong> Bloccata. Un ladro può tentare di scassinarla (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.8FVlwfkh4TTlTdyd]{Abilità}), oppure i personaggi possono provare ad abbatterla (vedi @UUID[JournalEntry.Zsu4G7vJJBdnuJIs.JournalEntryPage.VZf0yjDdzU0n7ACW]{Esplorazione}). Abbatterla mette in allerta Red Tom, che attende accanto alla porta per randellare chiunque entri ([probabilità di 4-su-6](chance:4) di sorpresa).</p>"
+      },
+      "12. Loft": {
+       "name": "12. Soppalco",
+       "text": "<div class=\"boxed-text\"><p>La cima dell'albero penetra le assi del pavimento, lasciandole lente e storte, scricchiolando mentre la casetta si assesta. <strong>4 cappelli rossi</strong> pendono tra i rami, e un ammasso di vecchie <strong>casse</strong> sta in fondo alla stanza.</p></div><p><strong>Entrare:</strong> Il peso di una persona fa crollare le assi del pavimento, facendo cadere tutto in @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.SW5jE5kXuICIqHCu]{Area 5}. [[/r 1d6]] danni a chiunque precipiti e a chiunque si trovi in @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.SW5jE5kXuICIqHCu]{Area 5}.</p><p><strong>4 cappelli rossi:</strong> I copricapi di ricambio dei berretti rossi: un cappello a punta, un cappello da giullare, un cilindro e un tricorno.</p><ul><li><strong>Indossare il cilindro:</strong> Fa apparire chi lo indossa come un berretto rosso per [[/r 1d3]] Round ogni volta che viene indossato.</li></ul><p><strong>Casse:</strong> Contengono sete pregiate (per 100 mo), 12 ampolle d'olio, 20 candele di cera d'api e 2 pugnali di ferro algido ([[/r 1d4]] danni, +1 danno contro le fate).</p><p><strong>Prendere oggetti:</strong> I cappelli e le casse possono essere estratti in sicurezza se trascinati o sollevati fuori dalla stanza (ad es. usando una corda e un rampino).</p>"
+      },
+      "13. Bedroom": {
+       "name": "13. Camera da Letto",
+       "text": "<div class=\"boxed-text\"><p>Un'anziana donna umana (<strong>Griselma</strong>) è legata a una sedia a dondolo da uno spesso avvolgimento di filato. Un berretto rosso arrabbiato e scalzo (<strong>Red Tom</strong>) la interroga brandendo un randello. Cuscini di piume giacciono squarciati sul pavimento, i cassetti sono aperti e vestiti sono sparsi ovunque. Un <strong>sacco rosso</strong> è appoggiato a una parete, traboccante di monete.</p></div><img class=\"monster-image float-right dolmenwood-art\" alt=\"The Weaver &amp; the Redcaps\" src=\"systems/dolmenwood/assets/quickstart/qs-16-the-weaver-the-redcaps-1.webp\"><p><strong>Griselma:</strong> Vedi barra laterale, PF 4. Legata e imbavagliata, lotta per liberarsi. Se liberata, spiega la situazione ai Personaggi Giocanti (vedi introduzione dell'avventura, @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.keKzdM7mTyOJ3uW5]{Il Tessitore &amp; i Berretti Rossi}).</p><p><strong>Red Tom:</strong> @UUID[Actor.pNyMiLYaslldblUi]{Statistiche}, PF 10. Sceglie il capo rimasto dal mucchio che sembra il più costoso e lo fa a pezzi ogni volta che Griselma rifiuta di obbedire alle sue richieste di lavorare per il Principe Cuordimalva.</p><ul><li><strong>Se affrontato:</strong> Red Tom minaccia di uccidere Griselma a meno che i Personaggi Giocanti non se ne vadano. Fisca una melodia speciale che chiama i berretti rossi vicini in suo aiuto. Se tutti e 4 si radunano, tentano una filastrocca (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.keKzdM7mTyOJ3uW5]{Berretto Rosso}). In combattimento, Tom cerca di frapporre Griselma tra sé e il gruppo.</li><li><strong>Possedimenti:</strong> 3 vistosi anelli d'oro (25 mo ciascuno) e un sacchetto con coulisse contenente 3 <em>Ghiande Magiche</em> (vedi barra laterale).</li></ul><p><strong>Sacco:</strong> Contiene il bottino dei berretti rossi:</p><ul><li><strong>Oro:</strong> 500 mo (monete fatate coniate con il volto del Principe Cuordimalva).</li><li><strong>Gioielli rubati:</strong> Una fibbia d'oro a forma di viverna avvolta su sé stessa (100 mo) e uno specchio da mano dorato inciso con unicorni danzanti (250 mo). Sono stati rubati ai rappresentanti della nobile casata umana Casa Ghilleferri. Se restituiti al sicuro, la casata ricompensa i Personaggi Giocanti con 300 mo.</li></ul><div class=\"boxed-text\"><h4>Griselma Harrow</h4><p>Un'anziana donna umana dagli occhi socchiusi e dall'espressione corrucciata e rugosa. La sua lunga treccia grigia sfiora il pavimento. Indossa un gilè di pelle di pecora e un abito di lana ricamato con dettagliati motivi floreali e brandisce un bastone da passeggio nodoso.</p><p><strong>Contegno (Legale):</strong> Bisbetico, testardo e pronto di mente, ma con un lato più tenero che rivela di rado. Si tira i capelli mentre pensa.</p><p><strong>Parlato:</strong> Stridula e precisa. Pianese.</p><p><strong>Desideri:</strong> Cacciare i \"piccoli diavoli\" che l'hanno catturata. Sistemare la sua casa e farla scendere da questo albero.</p><div class=\"monster-statblock\"><div class=\"monster-type\"><p><strong>Mortale Medio—Senziente—Legale</strong></p></div><div class=\"monster-stats\"><p><strong>Livello</strong> 1 <strong>CA</strong> 10 <strong>PF</strong> 4 <strong>Tiri Salvezza</strong> D12 R13 H14 B15 S16</p><p><strong>Att</strong> Bastone (+0, [[/r 1d3]]) <strong>Velocità</strong> 30 <strong>Morale</strong> 10 <strong>PX</strong> 10</p></div></div></div><div class=\"boxed-text\"><h4>Ghianda Magica</h4><p>Una grassa ghianda verde con cappuccio iridescente. Quando viene gettata a terra, cresce istantaneamente in una quercia alta 18 m.</p></div>"
+      },
+      "Epilogue": {
+       "name": "Epilogo",
+       "text": "<p>Sconfiggendo i berretti rossi, i Personaggi Giocanti si saranno di certo attirati l'ira del Principe Cuordimalva, che potrebbe intromettersi nelle loro imprese future.</p><p>Se Griselma viene salvata e i berretti rossi eliminati, dona al gruppo la sua <em>Mantello del Compagno Cordiale</em> (vedi @UUID[JournalEntry.BbGTV9re1UrfASrM.JournalEntryPage.E9TK3FFjqieU46EH]{Area 6}) come ringraziamento. Può anche finalmente dire ai personaggi la sua offerta di lavoro: suo nipote, Arda Vague, è scomparso, apparentemente rapito dalle fate mentre visitava le rovine in cima al vicino Poggio Sognante (vedi l'avventura <em>Flauti al Poggio Sognante</em> nel <em>Tomo dell'Ambientazione di Dolmenwood</em>). In alternativa, l'Arbitro può ideare un proprio incarico o aggancio per l'avventura.</p><p>Griselma può anche fungere da mandante per avventure future, se i giocatori desiderano commissionarle capi magici. Potrebbe inviarli in avventure per raccogliere i materiali rari e magici necessari a realizzarli.</p><div class=\"boxed-text\"><h4>PX per Oggetti Magici (Regola Opzionale)</h4><p>Il <em>Tomo dell'Ambientazione di Dolmenwood</em> dettaglia diverse opzioni aggiuntive per assegnare PX, comprese ricompense per traguardi, PX per il tesoro speso, ricompense per l'esplorazione e PX per oggetti magici.</p><p>Se si assegnano PX per oggetti magici, i valori degli oggetti in questa avventura sono i seguenti:</p><ul><li><strong>Mantello del Compagno Cordiale:</strong> 8.000 mo / 1.600 PX.</li><li><strong>Barattoli di colorante magico:</strong> 200 mo / 40 PX ciascuna.</li><li><strong>Ghiande magiche:</strong> 250 mo / 50 PX ciascuna.</li></ul></div>"
+      }
+     }
+    }
+   },
+   "scenes": {
+    "8i2rYTCUTTU78B65": {
+     "_id": "8i2rYTCUTTU78B65",
+     "name": "Radura e Quercia",
+     "navName": "Radura e Quercia",
+     "tokens": {
+      "Filchcroupe": "Filchcroupe",
+      "Hobnob": "Hobnob",
+      "Sheep": "Pecora"
+     },
+     "notes": {
+      "4. Tool Shed": "4. Capanno degli Attrezzi",
+      "1. Clearing": "1. Radura",
+      "2. Lookout Bough": "2. Ramo della Sentinella",
+      "3. Filchcroupes’ Nest": "3. Nido dei Filchcroupe",
+      "Cottage Interior (5-13)": "Interno della Casetta (5-13)"
+     }
+    },
+    "9w4EEfJg0QPQOiyQ": {
+     "_id": "9w4EEfJg0QPQOiyQ",
+     "name": "Interno della Casetta",
+     "navName": "Interno della Casetta",
+     "tokens": {
+      "Animated Clothes": "Abiti Animati",
+      "Glumgrubber": "Glumgrubber",
+      "Knicknocker": "Knicknocker",
+      "Red Tom": "Red Tom",
+      "Griselma Harrow": "Griselma Harrow"
+     },
+     "notes": {
+      "5. Tree-Filled Living Room": "5. Soggiorno Invaso dall'Albero",
+      "6. Cupboard Under the Stairs": "6. Ripostiglio Sotto le Scale",
+      "7. Ruined Kitchen": "7. Cucina in Rovine",
+      "8. Weaver’s Workshop": "8. Laboratorio della Tessitrice",
+      "9. Dye Room": "9. Sala dei Coloranti",
+      "10. Washroom": "10. Stanza da Bagno",
+      "11. Carpeted Hall": "11. Corridoio con Tappeto",
+      "12. Loft": "12. Soppalco",
+      "13. Bedroom": "13. Camera da Letto"
+     },
+     "drawings": {
+      "To 2": "Verso 2",
+      "Down to 1": "Giù al 1",
+      "Up to 11": "Su all'11",
+      "Down to 5": "Giù al 5"
+     }
+    }
+   },
+   "actors": {
+    "Lm4HldViCKGDvXUO": {
+     "_id": "Lm4HldViCKGDvXUO",
+     "name": "Bertha Candleswick",
+     "tokenName": "Bertha Candleswick",
+     "backgroundNotes": "<p>Sei fuggita dalle cure di tuo padre, un cavaliere malvagio e infame, per diventare accolta dell'Ordine Sacro di San Faxis. Ora viaggi per terre selvagge, intenzionata ad aiutare i bisognosi, uccidere mostri e, già che ci sei, assaggiare le birre locali.</p><p>Cuscino profumato: Lavanda. Ricamato con rose nere e spine.</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Qualsiasi armatura. Scudi. Qualsiasi arma.</p><p><strong>Risolutezza:</strong> Agisci per primo in caso di Tiri di Iniziativa pari (gli umani sono trattati come la parte vincente per questo Round).</p><p><strong>Individuazione di oggetti sacri:</strong> Toccando un oggetto per 1 Turno, puoi identificare se è incantato con magia sacra.</p><p><strong>Armamenti magici:</strong> Il tuo ordine religioso ti proibisce di usare armi, armature e scudi magici di origine arcana o fatata. Puoi usare solo armamenti di magia sacra.</p><p><strong>Scacciare i non-morti:</strong> Una volta per Turno, puoi mostrare il tuo simbolo sacro e tentare di respingere i mostri non-morti.</p><p><strong>Oggetti minuscoli:</strong> Simbolo sacro di legno. Camicie con volant e mazzolini di fiori. Zaino.</p>",
+     "items": {
+      "MJCQ3eHI0SimCn32": {
+       "_id": "MJCQ3eHI0SimCn32",
+       "name": "Human"
+      },
+      "kVBFMkoux4QqV0dG": {
+       "_id": "kVBFMkoux4QqV0dG",
+       "name": "Chierico"
+      },
+      "sSlH5313ovrWHLhJ": {
+       "_id": "sSlH5313ovrWHLhJ",
+       "name": "Corazza di Piastre"
+      },
+      "qFBGehRgm3Av5Svx": {
+       "_id": "qFBGehRgm3Av5Svx",
+       "name": "Spada lunga"
+      },
+      "26kc6vdSxqjMoEg3": {
+       "_id": "26kc6vdSxqjMoEg3",
+       "name": "Mazza"
+      },
+      "qjrURJyt7plJFcNN": {
+       "_id": "qjrURJyt7plJFcNN",
+       "name": "Borsello da Cintura"
+      },
+      "TJxtKztlMB9O0ZrO": {
+       "_id": "TJxtKztlMB9O0ZrO",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "viqdcn6dzk195LXp": {
+       "_id": "viqdcn6dzk195LXp",
+       "name": "Borraccia"
+      },
+      "WqVoL84kBh2Df4Er": {
+       "_id": "WqVoL84kBh2Df4Er",
+       "name": "Scatola dell'Acciarino"
+      },
+      "qEXIR304u0tqZlPe": {
+       "_id": "qEXIR304u0tqZlPe",
+       "name": "Torcia"
+      },
+      "f8fRJLSxlIuSAAcV": {
+       "_id": "f8fRJLSxlIuSAAcV",
+       "name": "Martello (Piccolo)"
+      },
+      "ZQuQXLZIMHTGYwR2": {
+       "_id": "ZQuQXLZIMHTGYwR2",
+       "name": "Chiodi di Ferro"
+      },
+      "bVqtVbkOiEsVcY7E": {
+       "_id": "bVqtVbkOiEsVcY7E",
+       "name": "Sacco a Pelo"
+      },
+      "EmXQHPPeUgH4jFEV": {
+       "_id": "EmXQHPPeUgH4jFEV",
+       "name": "Cuscino profumato"
+      },
+      "oo0XcY44f4CoUo9s": {
+       "_id": "oo0XcY44f4CoUo9s",
+       "name": "Simbolo Sacro (Legno)"
+      },
+      "Z46wERryZYrSZ6E7": {
+       "_id": "Z46wERryZYrSZ6E7",
+       "name": "Zaino"
+      }
+     }
+    },
+    "RF5EoxrA6HEy4UNB": {
+     "_id": "RF5EoxrA6HEy4UNB",
+     "name": "Brom Fraggleton",
+     "tokenName": "Brom Fraggleton",
+     "backgroundNotes": "<p>Hai passato 10 anni come eremita in una grotta, a rimuginare su un vecchio libro di preghiere, prima di concludere che non credevi davvero in Dio. Tornato dalla tua famiglia, hai trovato il tuo villaggio raso al suolo e hai intrapreso la vita del mercenario errante.</p><p>Effigie d'argilla: ti sussurra nel sonno.</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Qualsiasi armatura. Scudi. Qualsiasi arma.</p><p><strong>Risolutezza:</strong> Agisci per primo in caso di Tiri di Iniziativa pari (gli umani sono trattati come la parte vincente per questo Round).</p><p><strong>Oggetti minuscoli:</strong> Cappotto lungo di pelle di pecora. Zaino.</p>",
+     "items": {
+      "p0QzhvYn8VPyCHfv": {
+       "_id": "p0QzhvYn8VPyCHfv",
+       "name": "Human"
+      },
+      "CdsMD9t1J8UKIgUd": {
+       "_id": "CdsMD9t1J8UKIgUd",
+       "name": "Guerriero"
+      },
+      "JXCt8jWhHNGEOv1J": {
+       "_id": "JXCt8jWhHNGEOv1J",
+       "name": "Corazza di Maglia"
+      },
+      "9V6UkAJNRSPuuzMc": {
+       "_id": "9V6UkAJNRSPuuzMc",
+       "name": "Scudo"
+      },
+      "muuLGotIqFMkBmIy": {
+       "_id": "muuLGotIqFMkBmIy",
+       "name": "Spada lunga"
+      },
+      "JGeMiUnb9Dnt1oqI": {
+       "_id": "JGeMiUnb9Dnt1oqI",
+       "name": "Lancia"
+      },
+      "0XG8jeAeUqLbx1dt": {
+       "_id": "0XG8jeAeUqLbx1dt",
+       "name": "Borsello da Cintura"
+      },
+      "8XfW350KxKVQwrtZ": {
+       "_id": "8XfW350KxKVQwrtZ",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "1K7HLtbcucwwWbR2": {
+       "_id": "1K7HLtbcucwwWbR2",
+       "name": "Borraccia"
+      },
+      "m5hmSueFoPETtSmE": {
+       "_id": "m5hmSueFoPETtSmE",
+       "name": "Scatola dell'Acciarino"
+      },
+      "m9JmCMYZeSWmH0vJ": {
+       "_id": "m9JmCMYZeSWmH0vJ",
+       "name": "Torcia"
+      },
+      "Y5Sy3QUU2oAW3jjw": {
+       "_id": "Y5Sy3QUU2oAW3jjw",
+       "name": "Martello (Mazza da Demolizione)"
+      },
+      "BEZOUvZ2ynRm7HD7": {
+       "_id": "BEZOUvZ2ynRm7HD7",
+       "name": "Piede di Porco"
+      },
+      "kBE35GFZAPGttL2N": {
+       "_id": "kBE35GFZAPGttL2N",
+       "name": "Effigie d'argilla"
+      },
+      "YMa3qqcAlFLkTOIF": {
+       "_id": "YMa3qqcAlFLkTOIF",
+       "name": "Zaino"
+      }
+     }
+    },
+    "istUlR2Em0ssP2Bl": {
+     "_id": "istUlR2Em0ssP2Bl",
+     "name": "Frate Guillem Dunwaller",
+     "tokenName": "Frate Guillem Dunwaller",
+     "backgroundNotes": "<p>Rimasto orfano da bambino, sei cresciuto lavando boccali nel Rifugio di San Clavio. Da adulto, ti sei votato alla vita del frate errante, con l'obiettivo di esplorare tutto il Dolmenwood, catalogarne la profusione di funghi bizzarri e conversare con le fate.</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Nessuna armatura. Clava, pugnale, bastone, fionda.</p><p><strong>Armatura della fede:</strong> Bonus di +2 alla CA.</p><p><strong>Arnesi da cucina:</strong> Attacchi con arnesi da cucina (ad es. padella, salsiccia stagionata, prosciutto) per 1d4 danni.</p><p><strong>Risolutezza:</strong> Agisci per primo in caso di Tiri di Iniziativa pari (gli umani sono trattati come la parte vincente per questo Round).</p><p><strong>Erboristeria:</strong> Ogni dose di erbe che somministri cura 2 persone.</p><p><strong>Magia sacra:</strong> Lancia un incantesimo sacro al giorno.</p><p><strong>Scacciare i non-morti:</strong> Una volta per Turno, puoi mostrare il tuo simbolo sacro e tentare di respingere i mostri non-morti.</p><p><strong>Oggetti minuscoli:</strong> Saio da frate, l&#x27;abito tradizionale. Simbolo sacro di legno. Zaino.</p>",
+     "items": {
+      "6PkYGEkdaLj4uUGb": {
+       "_id": "6PkYGEkdaLj4uUGb",
+       "name": "Human"
+      },
+      "Y0vf41a6eSH9IQ9G": {
+       "_id": "Y0vf41a6eSH9IQ9G",
+       "name": "Frate"
+      },
+      "0LcchTd8iv5DF9cH": {
+       "_id": "0LcchTd8iv5DF9cH",
+       "name": "Bastone"
+      },
+      "VXhGhz1uJJtspLtF": {
+       "_id": "VXhGhz1uJJtspLtF",
+       "name": "Borsello da Cintura"
+      },
+      "StqLsFfAdEtPdUVj": {
+       "_id": "StqLsFfAdEtPdUVj",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "vK18zaMTDsW6C111": {
+       "_id": "vK18zaMTDsW6C111",
+       "name": "Borraccia"
+      },
+      "65Li9d4EwfDoPaLt": {
+       "_id": "65Li9d4EwfDoPaLt",
+       "name": "Scatola dell'Acciarino"
+      },
+      "N8NMcCKojduEXNw9": {
+       "_id": "N8NMcCKojduEXNw9",
+       "name": "Lanterna (Schermata)"
+      },
+      "cAaDFkCm74e39Pxk": {
+       "_id": "cAaDFkCm74e39Pxk",
+       "name": "Ampolla d'Olio"
+      },
+      "VsBRJ4cumj2ryncv": {
+       "_id": "VsBRJ4cumj2ryncv",
+       "name": "Salsiccia speziata lunga un piede"
+      },
+      "iPvnyINKVyoSLfGu": {
+       "_id": "iPvnyINKVyoSLfGu",
+       "name": "Simbolo Sacro (Legno)"
+      },
+      "7dobS5eFdKRjRNXz": {
+       "_id": "7dobS5eFdKRjRNXz",
+       "name": "Zaino"
+      },
+      "SivTTkhRnlwSpiFN": {
+       "_id": "SivTTkhRnlwSpiFN",
+       "name": "Guarigione Minore",
+       "description": "<p>Cura istantaneamente [[/r 1d6+1]] PF a una creatura vivente che tocchi.</p>",
+       "duration": "Istantaneo",
+       "prayerName": "Soffio di Santa Gigliola",
+       "range": "L'incantatore o una creatura vivente toccata"
+      },
+      "JbmnzDpyIBPWxcUp": {
+       "_id": "JbmnzDpyIBPWxcUp",
+       "name": "Mantello di Protezione",
+       "description": "<p>Ottieni un bonus di +1 alla CA e ai Tiri Salvezza quando sei attaccato da creature Caotiche. Le creature create o evocate dalla magia non possono attaccarti in mischia, a meno che tu non le attacchi. Dura 12 Turni.</p>",
+       "duration": "12 Turni",
+       "prayerName": "Parola di San Benestre",
+       "range": "L'incantatore"
+      },
+      "sctQSD2VOffdAu5K": {
+       "_id": "sctQSD2VOffdAu5K",
+       "name": "Leggera",
+       "description": "<p>Evoca un bagliore dorato che illumina un'area di 4,5 m di raggio. Dura 12 Turni.</p>",
+       "duration": "12 Turni",
+       "prayerName": "Benedizione di San Foggarzio",
+       "range": "36 m"
+      },
+      "CIc10qUARXhhJFB3": {
+       "_id": "CIc10qUARXhhJFB3",
+       "name": "Individuazione del Magico",
+       "description": "<p>La magia entro 18 m da te brilla. Dura 2 Turni.</p>",
+       "duration": "2 Turni",
+       "prayerName": "Saggezza di San Tormaso",
+       "range": "18 m"
+      }
+     }
+    },
+    "iiGFKltDVDTNEln2": {
+     "_id": "iiGFKltDVDTNEln2",
+     "name": "Merrild Bockstump",
+     "tokenName": "Merrild Bockstump",
+     "backgroundNotes": "<p>Apprendista presso gli stregoni malvagi di Lord Malbelato nel villaggio di Shagsend, sei fuggito nella notte dopo aver truffato i tuoi maestri del loro denaro in una partita a dadi ubriaca. Da allora porti il cappuccio basso in presenza di altri breggoli.</p><p>Fischietto di latta: i suoi suoni fanno impazzire i gatti.</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Nessuna armatura. Pugnale, bastone.</p><p><strong>Magia arcana:</strong> Puoi studiare un incantesimo dal tuo libro degli incantesimi ogni mattina. Puoi lanciarlo una volta. Scegli uno degli incantesimi arcani a p. 6.</p><p><strong>Pelliccia:</strong> +1 CA quando sei senza armatura o indossi un'armatura Leggera.</p><p><strong>Corna:</strong> Puoi attaccare con le corna per 1d4 danni, invece di attaccare con un'arma.</p><p><strong>Oggetti minuscoli:</strong> Vesti nere, ostentatamente ricamate con sigilli arcani. Cappotto e cappuccio enormi e pelosi. Zaino.</p>",
+     "items": {
+      "h9oZHQ76Igsk3YbR": {
+       "_id": "h9oZHQ76Igsk3YbR",
+       "name": "Breggle"
+      },
+      "nk7rwUlHEZN2S462": {
+       "_id": "nk7rwUlHEZN2S462",
+       "name": "Mago"
+      },
+      "E3NFuURMucFag8wp": {
+       "_id": "E3NFuURMucFag8wp",
+       "name": "Pugnale"
+      },
+      "ZkYDdFg1XfTABlFc": {
+       "_id": "ZkYDdFg1XfTABlFc",
+       "name": "Borsello da Cintura"
+      },
+      "ZQFE1a48W3Lwc6aF": {
+       "_id": "ZQFE1a48W3Lwc6aF",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "6ErN6wkepbFPzddh": {
+       "_id": "6ErN6wkepbFPzddh",
+       "name": "Borraccia"
+      },
+      "5vvGwbSz5V9CJV6c": {
+       "_id": "5vvGwbSz5V9CJV6c",
+       "name": "Scatola dell'Acciarino"
+      },
+      "xTn2F10sr3rEztfL": {
+       "_id": "xTn2F10sr3rEztfL",
+       "name": "Libro degli Incantesimi (Vuoto)"
+      },
+      "942DLOS1NZ0WbVDm": {
+       "_id": "942DLOS1NZ0WbVDm",
+       "name": "Torcia"
+      },
+      "NEp1Z4ozpKaPaenC": {
+       "_id": "NEp1Z4ozpKaPaenC",
+       "name": "Penna"
+      },
+      "VrIwP7UJ9nT18EEz": {
+       "_id": "VrIwP7UJ9nT18EEz",
+       "name": "Carta o Pergamena"
+      },
+      "uBwHDn3QXOhqCs7T": {
+       "_id": "uBwHDn3QXOhqCs7T",
+       "name": "Gomitolo di spago (30 m)"
+      },
+      "iPQWCCp3gf0eBPXd": {
+       "_id": "iPQWCCp3gf0eBPXd",
+       "name": "Fischietto"
+      },
+      "RuaRr6QQXfokE1qS": {
+       "_id": "RuaRr6QQXfokE1qS",
+       "name": "Zaino"
+      },
+      "a4AROXQTF31SgHPa": {
+       "_id": "a4AROXQTF31SgHPa",
+       "name": "Decifrare",
+       "description": "<p>Per 2 Turni, qualsiasi scritto su cui passi la mano brilla e si trasforma nella lingua pianese comune. Lo scritto trasformato ritorna normale quando l'incantesimo termina.</p>",
+       "duration": "2 Turni",
+       "range": "1,5 m"
+      },
+      "nYRNZUqzleHR4csb": {
+       "_id": "nYRNZUqzleHR4csb",
+       "name": "Incendiare / Estinguere",
+       "description": "<p>Quando lanciato, scegli di incendiare o estinguere:</p><p><strong>Incendiare:</strong> Un flusso di scintille colpisce un bersaglio entro 9 m, accendendo una fonte di luce o infliggendo 1 danno (il bersaglio può <strong>Tiro Salvezza Contro Raggio</strong> evitarlo).</p><p><strong>Estinguere:</strong> Zefiri vorticanti spengono una fiamma (fino alla dimensione di una torcia) entro 9 m. Se la fiamma è tenuta da una creatura, questa può <strong>Tiro Salvezza Contro Incantesimo</strong> resistere.</p>",
+       "duration": "Istantaneo",
+       "range": "9 m"
+      },
+      "UWgFLqdQWUKQrIyn": {
+       "_id": "UWgFLqdQWUKQrIyn",
+       "name": "Scheggia di Ioun",
+       "description": "<p>Una scheggia luminosa di cristallo dai colori vividi orbita attorno alla tua testa per 2 Turni. In qualsiasi momento puoi ordinarle di sparare a un bersaglio entro 36 m. Colpisce infallibilmente (nessun Tiro per Colpire o Tiro Salvezza) e infligge [[/r 1d6+1]] danni. Una volta sparata, la scheggia viene distrutta.</p>",
+       "duration": "2 Turni",
+       "range": "36 m"
+      }
+     }
+    },
+    "ypxnf7Nvu9PNIOip": {
+     "_id": "ypxnf7Nvu9PNIOip",
+     "name": "Ombra-del-Lamento-del-Dolore",
+     "tokenName": "Ombra-del-Lamento-del-Dolore",
+     "backgroundNotes": "<p>Esiliato dal tuo regno natale della Terra delle Fate per aver tradito il tuo signore, l'enigmatico Duca Che Custodisce i Sogni, vaghi per il mondo mortale. Hai scoperto un piacere nel Dolmenwood: spezzare i cuori dei mortali.</p><p>Bottiglia di vino: vuota. Quando viene tenuta sopra un liquido, lo attira dentro finché non è piena.</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Armatura Leggera. Armi Piccole / Medie.</p><p><strong>Colpire alle spalle:</strong> Quando attacchi alle spalle un bersaglio ignaro con un pugnale: +4 all'Attacco, 3d4 danni con un colpo riuscito.</p><p><strong>Vulnerabile al ferro algido:</strong> Subisci 1 danno aggiuntivo dagli attacchi con armi di ferro algido.</p><p><strong>Mascherare oggetto (sortilegio):</strong> Puoi far apparire magicamente un oggetto toccato come qualcos'altro di dimensioni simili. Il sortilegio dura finché qualcun altro tocca l'oggetto o tu usi questo sortilegio su un oggetto diverso.</p><p><strong>Bellezza ultraterrena:</strong> +2 al Carisma (fino a un massimo di 18) quando interagisci con i mortali.</p><p><strong>Oggetti minuscoli:</strong> Abbigliamento regale logoro. Zaino.</p>",
+     "items": {
+      "MQVABF8kp44CWvAt": {
+       "_id": "MQVABF8kp44CWvAt",
+       "name": "Elf"
+      },
+      "iJ28HYyh1WzOJvp4": {
+       "_id": "iJ28HYyh1WzOJvp4",
+       "name": "Ladro"
+      },
+      "BSXjeyvcqzwtPtSg": {
+       "_id": "BSXjeyvcqzwtPtSg",
+       "name": "Cuoio"
+      },
+      "uTRO4lXRpfxkV8tg": {
+       "_id": "uTRO4lXRpfxkV8tg",
+       "name": "Pugnale"
+      },
+      "XN1LxAgqatwfKMWy": {
+       "_id": "XN1LxAgqatwfKMWy",
+       "name": "Arco corto"
+      },
+      "1noJ7OP51XVgmqB1": {
+       "_id": "1noJ7OP51XVgmqB1",
+       "name": "Freccia"
+      },
+      "2vGgy3qRaK4iWgP4": {
+       "_id": "2vGgy3qRaK4iWgP4",
+       "name": "Borsello da Cintura"
+      },
+      "XdCBvdZyXxRWqOJZ": {
+       "_id": "XdCBvdZyXxRWqOJZ",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "I2JAbArMDRUhvht5": {
+       "_id": "I2JAbArMDRUhvht5",
+       "name": "Borraccia"
+      },
+      "3rdKs6lVzIVuoXfY": {
+       "_id": "3rdKs6lVzIVuoXfY",
+       "name": "Scatola dell'Acciarino"
+      },
+      "bS1voDEKKJn1Z7zW": {
+       "_id": "bS1voDEKKJn1Z7zW",
+       "name": "Corda di 15 m"
+      },
+      "BT6cbwMDFmTK4Av0": {
+       "_id": "BT6cbwMDFmTK4Av0",
+       "name": "Rampino"
+      },
+      "uaGDLZuniKJwlSNG": {
+       "_id": "uaGDLZuniKJwlSNG",
+       "name": "Arnesi da Scasso"
+      },
+      "kgBZEtuWPbFrAg0H": {
+       "_id": "kgBZEtuWPbFrAg0H",
+       "name": "Bottiglia di vino"
+      },
+      "nuEXkCYo9KooTQJf": {
+       "_id": "nuEXkCYo9KooTQJf",
+       "name": "Zaino"
+      }
+     }
+    },
+    "vdqbHUaeVz62g7CD": {
+     "_id": "vdqbHUaeVz62g7CD",
+     "name": "Squib Oddpolyp",
+     "tokenName": "Squib Oddpolyp",
+     "backgroundNotes": "<p>Sei cresciuto tra coltivatori di vesce nelle umide contrade del Pacciameto. Visitando un oracolo delle muffe, hai avuto la visione di diventare un ricco proprietario di taverna, distillando il tuo liquore di lievito speciale. Hai lasciato il tuo villaggio per cercare fortuna.</p><p>Knobbler: un allegrone (maialino dorato in miniatura con zanne arricciate e coda attorcigliata). Animale Piccolo, Int Animale, Neutrale. Livello 1, CA 13, PF 4, Tiri Salvezza D12 R13 H14 B15 S16, Att Zanne (+0, 1d4), Velocità 40, Morale 7</p><h3>Tratti</h3><p><strong>Addestramento nel combattimento:</strong> Armatura Leggera. Scudi. Qualsiasi arma.</p><p><strong>Attacchi a distanza:</strong> Bonus di +1 all'Attacco con tutte le armi a distanza.</p><p><strong>Compagno animale:</strong> Knobbler, vedi altre note. Ti segue ovunque e obbedisce ai tuoi comandi di base. Non effettua mai Prova di Morale se ti difende.</p><p><strong>Cantore delle serrature:</strong> 2-su-6 di probabilità di aprire una serratura cantandole per 1 Turno.</p><p><strong>Resilienza:</strong> Bonus di +4 ai Tiri Salvezza contro spore e veleni fungini, bonus di +2 a tutti gli altri Tiri Salvezza.</p><p><strong>Trofei:</strong> Quando porti un trofeo di dimensioni notevoli di una creatura che hai cacciato e ucciso, ottieni un bonus di +1 ai Tiri per Colpire e ai Tiri Salvezza contro creature dello stesso tipo.</p><p><strong>Orientamento:</strong> 3-su-6 di probabilità di ritrovare la strada se il gruppo si perde.</p><p><strong>Oggetti minuscoli:</strong> Cappello di vescia. Zaino.</p>",
+     "items": {
+      "SvPcyRBq9MaTkbxB": {
+       "_id": "SvPcyRBq9MaTkbxB",
+       "name": "Mossling"
+      },
+      "oqghf7Ax8rAWjUt0": {
+       "_id": "oqghf7Ax8rAWjUt0",
+       "name": "Cacciatore"
+      },
+      "JAmdkyoGBwBZtxe1": {
+       "_id": "JAmdkyoGBwBZtxe1",
+       "name": "Corteccia"
+      },
+      "FYBm1jZ1v7to8mST": {
+       "_id": "FYBm1jZ1v7to8mST",
+       "name": "Spada corta"
+      },
+      "xmhqQZPbVvNegrMM": {
+       "_id": "xmhqQZPbVvNegrMM",
+       "name": "Fionda"
+      },
+      "PXOEY2MByHs8X4Qj": {
+       "_id": "PXOEY2MByHs8X4Qj",
+       "name": "Freccia"
+      },
+      "gUAmWauELcPBK7fB": {
+       "_id": "gUAmWauELcPBK7fB",
+       "name": "Borsello da Cintura"
+      },
+      "HGSiRW8CSnXtBnSn": {
+       "_id": "HGSiRW8CSnXtBnSn",
+       "name": "Razioni (Conservate, 1 Giorno)"
+      },
+      "6WxJhqvg3EDjHRZZ": {
+       "_id": "6WxJhqvg3EDjHRZZ",
+       "name": "Borraccia"
+      },
+      "jd7rUtYTbAEAZn5J": {
+       "_id": "jd7rUtYTbAEAZn5J",
+       "name": "Scatola dell'Acciarino"
+      },
+      "ueSUXUvSqDBi7AgV": {
+       "_id": "ueSUXUvSqDBi7AgV",
+       "name": "Lanterna (Schermata)"
+      },
+      "eI9In2AxzDri3FRf": {
+       "_id": "eI9In2AxzDri3FRf",
+       "name": "Ampolla d'Olio"
+      },
+      "bq8uRenEB1qQFWjC": {
+       "_id": "bq8uRenEB1qQFWjC",
+       "name": "Vasetto di olio da massaggio al formaggio blu"
+      },
+      "1x2fCl3lSCRxqQBz": {
+       "_id": "1x2fCl3lSCRxqQBz",
+       "name": "Zaino"
+      }
+     }
+    },
+    "fYZeyOnO6Dh1lxzH": {
+     "_id": "fYZeyOnO6Dh1lxzH",
+     "name": "Filchcroupe",
+     "tokenName": "Filchcroupe",
+     "description": "Uccelli aggressivi dal collo lungo, con piume verde e marrone maculate, creste di piume cremisi sul capo e bargigli pendenti. I maschi decorano i nidi con oggetti lucenti e attaccano gli umanoidi per derubarli. Noti per le loro sonore e profonde strombettate.",
+     "abilities": [
+      {
+       "description": "2-su-6 di probabilità di portare 2d6 mo in ninnoli lucenti nella tasca della gola.",
+       "name": "Ninnoli lucenti"
+      }
+     ],
+     "attacks": [
+      {
+       "attackName": "Morso"
+      }
+     ]
+    },
+    "AhDM0ODUN7Ubg3IC": {
+     "_id": "AhDM0ODUN7Ubg3IC",
+     "name": "Abiti Animati",
+     "tokenName": "Abiti Animati",
+     "description": "Una massa sventolante di sciarpe, camicette e mutandine. Un tempo assistente magica di Griselma, ora impazzita per lo shock della cattura della sua padrona.",
+     "abilities": [
+      {
+       "description": "Non ferito da armi contundenti.",
+       "name": "Immunità ai danni"
+      },
+      {
+       "description": "Intralcia una vittima con un attacco riuscito, infliggendo 1 danno automatico per Round, finché non viene ucciso. Dopo aver intralciato, può attaccare altre vittime, intralciando fino a 3 bersagli alla volta.",
+       "name": "Intralciare"
+      }
+     ],
+     "attacks": [
+      {
+       "attackEffect": "Intralcia una vittima con un attacco riuscito, infliggendo 1 danno automatico per Round, finché non viene ucciso. Dopo aver intralciato, può attaccare altre vittime, intralciando fino a 3 bersagli alla volta.",
+       "attackName": "Avvolgere"
+      }
+     ]
+    },
+    "HIjwkJqdiNixSfxd": {
+     "_id": "HIjwkJqdiNixSfxd",
+     "name": "Griselma Harrow",
+     "tokenName": "Griselma Harrow",
+     "description": "Un'anziana donna umana dagli occhi socchiusi e dall'espressione corrucciata e rugosa. La sua lunga treccia grigia sfiora il pavimento. Indossa un gilè di pelle di pecora e un abito di lana ricamato con dettagliati motivi floreali e brandisce un bastone da passeggio nodoso. Contegno (Legale): Bisbetico, testardo e pronto di mente, ma con un lato più tenero che rivela di rado. Si tira i capelli mentre pensa. Parlata: Stridula e precisa. Pianese. Desideri: Cacciare i \"piccoli diavoli\" che l'hanno catturata. Sistemare la sua casa e farla scendere da questo albero.",
+     "attacks": [
+      {
+       "attackName": "Bastone"
+      }
+     ]
+    },
+    "ICdxFKS2PE5g8kdo": {
+     "_id": "ICdxFKS2PE5g8kdo",
+     "name": "Knobbler di Squib",
+     "tokenName": "Knobbler di Squib",
+     "description": "Un allegrone: un maialino dorato in miniatura con zanne arricciate e coda attorcigliata. Il compagno animale di Squib Oddpolyp.",
+     "attacks": [
+      {
+       "attackName": "Zanne"
+      }
+     ]
+    },
+    "pNyMiLYaslldblUi": {
+     "_id": "pNyMiLYaslldblUi",
+     "name": "Red Tom",
+     "tokenName": "Red Tom",
+     "description": "<p>Voce grave e burbera, un occhio socchiuso. Indossa un cilindro cremisi rattoppato. Capo dei berretti rossi, è concentrato unicamente sulla missione e tiene gli altri in riga a suon di manrovesci.</p>Banditi fatati agli ordini del Principe Cuordimalva, giunti nel Dolmenbosco per provocare, malmenare e rapinare i mortali. Sembrano umani tarchiati con capelli bianchi, barbe lanose, occhi scintillanti e sorrisi lascivi.",
+     "abilities": [
+      {
+       "description": "In quanto fate, i berretti rossi subiscono 1 punto di danno aggiuntivo quando vengono colpiti da armi di ferro algido.",
+       "name": "Ferro algido"
+      },
+      {
+       "description": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "name": "KO"
+      },
+      {
+       "description": "Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa [[/r 1d6]] i mortali entro 15 m cadono in un sonno magico per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "name": "Filastrocche (una volta al giorno)"
+      },
+      {
+       "description": "Le vittime svenute vengono derubate dei loro averi (salvo l'argento) e talvolta degli abiti esterni.",
+       "name": "Rapina"
+      }
+     ],
+     "attacks": [
+      {
+       "attackEffect": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "attackName": "Clave"
+      },
+      {
+       "attackEffect": "(Una volta al giorno) Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa cadere in un sonno magico [[/r 1d6]] mortali entro 15 m per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "attackName": "Filastrocca"
+      }
+     ]
+    },
+    "e0gpoV33HRkqXskI": {
+     "_id": "e0gpoV33HRkqXskI",
+     "name": "Glumgrubber",
+     "tokenName": "Glumgrubber",
+     "description": "<p>Mente semplice, braccia spesse. Indossa una bombetta rosso ciliegia inclinata da un lato. Preferisce risolvere le questioni con la violenza. Nonostante sia il più grande, obbedisce a Red Tom senza fiatare.</p>Banditi fatati agli ordini del Principe Cuordimalva, giunti nel Dolmenbosco per provocare, malmenare e rapinare i mortali. Sembrano umani tarchiati con capelli bianchi, barbe lanose, occhi scintillanti e sorrisi lascivi.",
+     "abilities": [
+      {
+       "description": "In quanto fate, i berretti rossi subiscono 1 punto di danno aggiuntivo quando vengono colpiti da armi di ferro algido.",
+       "name": "Ferro algido"
+      },
+      {
+       "description": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "name": "KO"
+      },
+      {
+       "description": "Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa [[/r 1d6]] i mortali entro 15 m cadono in un sonno magico per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "name": "Filastrocche (una volta al giorno)"
+      },
+      {
+       "description": "Le vittime svenute vengono derubate dei loro averi (salvo l'argento) e talvolta degli abiti esterni.",
+       "name": "Rapina"
+      }
+     ],
+     "attacks": [
+      {
+       "attackEffect": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "attackName": "Clave"
+      },
+      {
+       "attackEffect": "(Una volta al giorno) Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa cadere in un sonno magico [[/r 1d6]] mortali entro 15 m per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "attackName": "Filastrocca"
+      }
+     ]
+    },
+    "YM8vDL7HouGGcfQu": {
+     "_id": "YM8vDL7HouGGcfQu",
+     "name": "Knicknocker",
+     "tokenName": "Knicknocker",
+     "description": "<p>Arrogante, allampanato, baffi arricciati. Indossa un fez scarlatto. Il più piccolo dei berretti rossi, usa il suo acuto intelletto per compensare la taglia. Viene maltrattato dagli altri e li detesta in silenzio.</p>Banditi fatati agli ordini del Principe Cuordimalva, giunti nel Dolmenbosco per provocare, malmenare e rapinare i mortali. Sembrano umani tarchiati con capelli bianchi, barbe lanose, occhi scintillanti e sorrisi lascivi.",
+     "abilities": [
+      {
+       "description": "In quanto fate, i berretti rossi subiscono 1 punto di danno aggiuntivo quando vengono colpiti da armi di ferro algido.",
+       "name": "Ferro algido"
+      },
+      {
+       "description": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "name": "KO"
+      },
+      {
+       "description": "Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa [[/r 1d6]] i mortali entro 15 m cadono in un sonno magico per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "name": "Filastrocche (una volta al giorno)"
+      },
+      {
+       "description": "Le vittime svenute vengono derubate dei loro averi (salvo l'argento) e talvolta degli abiti esterni.",
+       "name": "Rapina"
+      }
+     ],
+     "attacks": [
+      {
+       "attackEffect": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "attackName": "Clave"
+      },
+      {
+       "attackEffect": "(Una volta al giorno) Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa cadere in un sonno magico [[/r 1d6]] mortali entro 15 m per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "attackName": "Filastrocca"
+      }
+     ]
+    },
+    "K6dFhHoAjbMvUG0Q": {
+     "_id": "K6dFhHoAjbMvUG0Q",
+     "name": "Hobnob",
+     "tokenName": "Hobnob",
+     "description": "<p>Giocoso, sorriso sdentato. Indossa un cappello a calza a strisce rosse e rosa. Ama barzellette e scherzi, e si distrae facilmente. Hobnob si è annoiato di questo incarico e del mondo mortale, e vuole solo che succeda qualcosa di interessante.</p>Banditi fatati agli ordini del Principe Cuordimalva, giunti nel Dolmenbosco per provocare, malmenare e rapinare i mortali. Sembrano umani tarchiati con capelli bianchi, barbe lanose, occhi scintillanti e sorrisi lascivi.",
+     "abilities": [
+      {
+       "description": "In quanto fate, i berretti rossi subiscono 1 punto di danno aggiuntivo quando vengono colpiti da armi di ferro algido.",
+       "name": "Ferro algido"
+      },
+      {
+       "description": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "name": "KO"
+      },
+      {
+       "description": "Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa [[/r 1d6]] i mortali entro 15 m cadono in un sonno magico per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "name": "Filastrocche (una volta al giorno)"
+      },
+      {
+       "description": "Le vittime svenute vengono derubate dei loro averi (salvo l'argento) e talvolta degli abiti esterni.",
+       "name": "Rapina"
+      }
+     ],
+     "attacks": [
+      {
+       "attackEffect": "I berretti rossi non combattono mai per uccidere, ma solo per tramortire i nemici. Un colpo che ridurrebbe il bersaglio a 0 PF lo rende invece svenuto per 6 Turni, lasciandolo a 1 PF.",
+       "attackName": "Clave"
+      },
+      {
+       "attackEffect": "(Una volta al giorno) Un gruppo di 4 o più berretti rossi può intonare una filastrocca canzonatoria che fa cadere in un sonno magico [[/r 1d6]] mortali entro 15 m per 6 Turni ([Tiro Salvezza Contro Incantesimo](save:spell) per resistere).",
+       "attackName": "Filastrocca"
+      }
+     ]
+    },
+    "mqtWDqlyWPUZ9C1t": {
+     "_id": "mqtWDqlyWPUZ9C1t",
+     "name": "Pecora",
+     "tokenName": "Pecora",
+     "description": "<p>Ognuna ha un orecchio intagliato e non si allontana se avvicinata.</p>",
+     "encounters": "1d6"
+    }
+   },
+   "items": {
+    "8ULud2nQGljrLAcu": {
+     "_id": "8ULud2nQGljrLAcu",
+     "name": "Decifrare",
+     "description": "<p>Per 2 Turni, qualsiasi scritto su cui passi la mano brilla e si trasforma nella lingua pianese comune. Lo scritto trasformato ritorna normale quando l'incantesimo termina.</p>",
+     "duration": "2 Turni",
+     "range": "1,5 m"
+    },
+    "nSWCW12iFBSUmJO5": {
+     "_id": "nSWCW12iFBSUmJO5",
+     "name": "Incendiare / Estinguere",
+     "description": "<p>Quando lanciato, scegli di incendiare o estinguere:</p><p><strong>Incendiare:</strong> Un flusso di scintille colpisce un bersaglio entro 9 m, accendendo una fonte di luce o infliggendo 1 danno (il bersaglio può <strong>Tiro Salvezza Contro Raggio</strong> evitarlo).</p><p><strong>Estinguere:</strong> Zefiri vorticanti spengono una fiamma (fino alla dimensione di una torcia) entro 9 m. Se la fiamma è tenuta da una creatura, questa può <strong>Tiro Salvezza Contro Incantesimo</strong> resistere.</p>",
+     "duration": "Istantaneo",
+     "range": "9 m"
+    },
+    "9Eg5CRdG68hFQ2yL": {
+     "_id": "9Eg5CRdG68hFQ2yL",
+     "name": "Scheggia di Ioun",
+     "description": "<p>Una scheggia luminosa di cristallo dai colori vividi orbita attorno alla tua testa per 2 Turni. In qualsiasi momento puoi ordinarle di sparare a un bersaglio entro 36 m. Colpisce infallibilmente (nessun Tiro per Colpire o Tiro Salvezza) e infligge [[/r 1d6+1]] danni. Una volta sparata, la scheggia viene distrutta.</p>",
+     "duration": "2 Turni",
+     "range": "36 m"
+    },
+    "2YEtJDFCCQUHnANo": {
+     "_id": "2YEtJDFCCQUHnANo",
+     "name": "Guarigione Minore",
+     "description": "<p>Cura istantaneamente [[/r 1d6+1]] PF a una creatura vivente che tocchi.</p>",
+     "duration": "Istantaneo",
+     "prayerName": "Soffio di Santa Gigliola",
+     "range": "L'incantatore o una creatura vivente toccata"
+    },
+    "Ph7otwGpA7Slp6RM": {
+     "_id": "Ph7otwGpA7Slp6RM",
+     "name": "Mantello di Protezione",
+     "description": "<p>Ottieni un bonus di +1 alla CA e ai Tiri Salvezza quando sei attaccato da creature Caotiche. Le creature create o evocate dalla magia non possono attaccarti in mischia, a meno che tu non le attacchi. Dura 12 Turni.</p>",
+     "duration": "12 Turni",
+     "prayerName": "Parola di San Benestre",
+     "range": "L'incantatore"
+    },
+    "G9mgxwtq82z2LxDH": {
+     "_id": "G9mgxwtq82z2LxDH",
+     "name": "Leggera",
+     "description": "<p>Evoca un bagliore dorato che illumina un'area di 4,5 m di raggio. Dura 12 Turni.</p>",
+     "duration": "12 Turni",
+     "prayerName": "Benedizione di San Foggarzio",
+     "range": "36 m"
+    },
+    "ZAIeOylqCYQ0Y3nB": {
+     "_id": "ZAIeOylqCYQ0Y3nB",
+     "name": "Individuazione del Magico",
+     "description": "<p>La magia entro 18 m da te brilla. Dura 2 Turni.</p>",
+     "duration": "2 Turni",
+     "prayerName": "Saggezza di San Tormaso",
+     "range": "18 m"
+    },
+    "Hgc4S81HKVldPfNs": {
+     "_id": "Hgc4S81HKVldPfNs",
+     "name": "Mantello del Compagno Cordiale",
+     "effectText": "<p>Un mantello di lana dall'aspetto normale con una fibbia d'ottone a forma di faccia allegra. Se alla fibbia vengono dati 1 razione di cibo e un sorso di alcol la sera, il mantello produce un calore corroborante per chi lo indossa per tutta la notte. Le condizioni atmosferiche e la mancanza di fuoco o attrezzatura da campeggio non impediscono a chi lo indossa di fare una buona notte di riposo.</p>",
+     "notes": "<p>Un mantello di lana dall'aspetto normale con una fibbia d'ottone a forma di faccia allegra. Se alla fibbia vengono dati 1 razione di cibo e un sorso di alcol la sera, il mantello produce un calore corroborante per chi lo indossa per tutta la notte. Le condizioni atmosferiche e la mancanza di fuoco o attrezzatura da campeggio non impediscono a chi lo indossa di fare una buona notte di riposo.</p>"
+    },
+    "3VdMXihmmYhLiSxf": {
+     "_id": "3VdMXihmmYhLiSxf",
+     "name": "Ghianda Magica",
+     "effectText": "<p>Una grassa ghianda verde con cappuccio iridescente. Quando viene gettata a terra, cresce istantaneamente in una quercia alta 18 m.</p>",
+     "notes": "<p>Una grassa ghianda verde con cappuccio iridescente. Quando viene gettata a terra, cresce istantaneamente in una quercia alta 18 m.</p>"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "DOLMEN": {
+  "Kindreds": {
+   "breggle": "Breggolo",
+   "elf": "Elfo",
+   "grimalkin": "Grimalchino",
+   "human": "Umano",
+   "mossling": "Muschiolino",
+   "woodgrue": "Spaventaboschi"
+  },
+  "KindredDetails": {
+   "Title": "Dettagli della Genìa",
+   "KindredType": "Tipo di Genìa",
+   "CurrentAge": "Età Attuale",
+   "Lifespan": "Longevità",
+   "Height": "Altezza",
+   "Weight": "Peso",
+   "Feet": "(ft)",
+   "Cm": "(cm)",
+   "Lbs": "(lb)",
+   "Kg": "(kg)",
+   "Imperial": "Imperiale",
+   "Metric": "Metrico",
+   "UnitSystem": "Sistema di Unità",
+   "ValueYears": "{value} anni",
+   "HeightFormat": "{feet} ({cm} centimetri)",
+   "WeightFormat": "{lbs} lb ({kg} kg)"
+  },
+  "Languages": {
+   "woldish": "Pianese",
+   "gaffe": "Belaccio",
+   "caprice": "Caprizio",
+   "sylvan": "Silvano",
+   "highElfish": "Alto Elfico",
+   "mewl": "Miagolese",
+   "mulch": "Pacciamese",
+   "EditTitle": "Modifica Linguaggi",
+   "None": "Nessun linguaggio",
+   "Custom": "Personalizzato",
+   "CustomPlaceholder": "Inserisci il nome del linguaggio"
+  },
+  "KindredSheetTitle": "Scheda della Genìa",
+  "NameRoll": {
+   "Male": "Maschile",
+   "Female": "Femminile",
+   "Unisex": "Unisex",
+   "Rustic": "Rustico",
+   "Courtly": "Aulico"
+  },
+  "Kindred": {
+   "Title": "Genìa",
+   "Name": "Nome della Genìa",
+   "TabDetails": "Dettagli",
+   "TabTraits": "Tratti",
+   "Identity": "Identità",
+   "PhysicalCharacteristics": "Caratteristiche Fisiche",
+   "CulturalTraits": "Tratti Culturali",
+   "KindredId": "ID Genìa",
+   "LocalizationKey": "Chiave di Localizzazione",
+   "Size": "Taglia",
+   "CreatureType": "Tipo di Creatura",
+   "HasFur": "Ha Pelliccia",
+   "AgeFormula": "Formula Età",
+   "LifespanFormula": "Formula Longevità",
+   "HeightFormula": "Formula Altezza (pollici)",
+   "WeightFormula": "Formula Peso (libbre)",
+   "Languages": "Linguaggi Madri",
+   "NameRollGroups": "Gruppi di Tiri per il Nome (JSON)",
+   "Traits": "Tratti (JSON)",
+   "TraitsJSON": "Definizione dei Tratti"
+  }
+ }
+}

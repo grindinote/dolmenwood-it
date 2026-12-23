@@ -1,0 +1,173 @@
+{
+ "JournalEntry": {
+  "name": "name",
+  "pages": {
+   "path": "pages",
+   "converter": "document",
+   "documentType": "JournalEntryPage",
+   "cardinality": "many"
+  }
+ },
+ "JournalEntryPage": {
+  "name": "name",
+  "caption": "image.caption",
+  "text": "text.content"
+ },
+ "TableResult": {
+  "_identity": {
+   "export": [
+    "range",
+    "_id"
+   ],
+   "match": [
+    "_id",
+    "range"
+   ]
+  },
+  "name": "name",
+  "description": "description"
+ },
+ "RollTable": {
+  "name": "name",
+  "description": "description",
+  "results": {
+   "path": "results",
+   "converter": "document",
+   "documentType": "TableResult",
+   "cardinality": "many"
+  }
+ },
+ "Item": {
+  "name": "name",
+  "description": "system.description",
+  "notes": "system.notes",
+  "effectText": "system.effects",
+  "prayerName": "system.prayerName",
+  "duration": "system.duration",
+  "range": "system.range",
+  "usageFrequency": "system.usageFrequency",
+  "effects": {
+   "path": "effects",
+   "converter": "document",
+   "documentType": "ActiveEffect",
+   "cardinality": "many"
+  }
+ },
+ "ActiveEffect": {
+  "name": "name",
+  "description": "description"
+ },
+ "Actor": {
+  "name": "name",
+  "description": "system.description",
+  "backgroundNotes": "system.background.notes",
+  "notes": "system.notes",
+  "behaviour": "system.behaviour",
+  "speech": "system.speech",
+  "possessions": "system.possessions",
+  "encounters": "system.encounters",
+  "crewAnimals": "system.crewAnimals",
+  "treasureType": "system.treasureType",
+  "tokenName": {
+   "path": "prototypeToken.name",
+   "converter": "name"
+  },
+  "abilities": {
+   "path": "system.specialAbilities",
+   "converter": "structured",
+   "cardinality": "many",
+   "container": "array",
+   "mapping": {
+    "name": "name",
+    "description": "description"
+   }
+  },
+  "attacks": {
+   "path": "system.attacks",
+   "converter": "structured",
+   "cardinality": "many",
+   "container": "array",
+   "mapping": {
+    "attackName": "attackName",
+    "attackEffect": "attackEffect"
+   }
+  },
+  "items": {
+   "path": "items",
+   "converter": "document",
+   "documentType": "Item",
+   "cardinality": "many"
+  },
+  "effects": {
+   "path": "effects",
+   "converter": "document",
+   "documentType": "ActiveEffect",
+   "cardinality": "many"
+  }
+ },
+ "Scene": {
+  "name": "name",
+  "navName": "navName",
+  "tiles": {
+   "path": "tiles",
+   "converter": "nameCollection"
+  },
+  "tokens": {
+   "path": "tokens",
+   "converter": "nameCollection"
+  },
+  "drawings": {
+   "path": "drawings",
+   "converter": "textCollection"
+  },
+  "notes": {
+   "path": "notes",
+   "converter": "textCollection"
+  },
+  "regions": {
+   "path": "regions",
+   "converter": "document",
+   "documentType": "Region",
+   "cardinality": "many"
+  }
+ },
+ "Adventure": {
+  "name": "name",
+  "description": "description",
+  "caption": "caption",
+  "folders": {
+   "path": "folders",
+   "converter": "nameCollection"
+  },
+  "journals": {
+   "path": "journal",
+   "converter": "document",
+   "documentType": "JournalEntry",
+   "cardinality": "many"
+  },
+  "scenes": {
+   "path": "scenes",
+   "converter": "document",
+   "documentType": "Scene",
+   "cardinality": "many"
+  },
+  "actors": {
+   "path": "actors",
+   "converter": "document",
+   "documentType": "Actor",
+   "cardinality": "many"
+  },
+  "items": {
+   "path": "items",
+   "converter": "document",
+   "documentType": "Item",
+   "cardinality": "many"
+  },
+  "tables": {
+   "path": "tables",
+   "converter": "document",
+   "documentType": "RollTable",
+   "cardinality": "many"
+  }
+ }
+}

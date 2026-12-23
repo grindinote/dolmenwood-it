@@ -1,0 +1,29 @@
+{
+ "label": "Stirpi",
+ "entries": {
+  "1b9a34393fb9d1a0": {
+   "_id": "1b9a34393fb9d1a0",
+   "name": "Mossling"
+  },
+  "210af7af901b9ceb": {
+   "_id": "210af7af901b9ceb",
+   "name": "Grimalkin"
+  },
+  "3f0e5cfcc53eca60": {
+   "_id": "3f0e5cfcc53eca60",
+   "name": "Human"
+  },
+  "750f68c4baeceef9": {
+   "_id": "750f68c4baeceef9",
+   "name": "Woodgrue"
+  },
+  "a56a6345d41f23b1": {
+   "_id": "a56a6345d41f23b1",
+   "name": "Breggle"
+  },
+  "a7b6b0db63831921": {
+   "_id": "a7b6b0db63831921",
+   "name": "Elf"
+  }
+ }
+}
