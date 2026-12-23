@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.jpg" alt="Dolmenwood IT — traduzione italiana non ufficiale per Foundry VTT" width="100%">
+</p>
+
 # Dolmenwood IT — traduzione italiana del sistema (pacchetto gratuito)
 
 **🇮🇹 Italiano** · [🇬🇧 English](README.en.md)
